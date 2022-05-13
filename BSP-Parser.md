@@ -51,6 +51,7 @@ The BSP Parser offers a lot of map-functions and data.
 <nobr>![alt text][sh]<nobr>[BSPObject]:GetGameLumpHeaders()                     |[Table]  |Returns a list of gamelumps.
 
 <details><summary>BSPObject StaticProp Functions.</summary>
+
 |BSPObject StaticProp Functions                                                      | Returns   | Description |
 |----------------------------------------------------------------------------|-------|-----------------|
 <nobr>![alt text][sh]<nobr>[BSPObject]:GetStaticProp( [Number]&nbsp;index )     |[StaticProp]|Returns the static-prop object from said index.
@@ -62,6 +63,7 @@ The BSP Parser offers a lot of map-functions and data.
 </details>
 
 <details><summary>BSPObject Entity Functions.</summary>
+
 |BSPObject StaticProp Functions                                                      | Returns   | Description |
 |----------------------------------------------------------------------------|-------|-----------------|
 <nobr>![alt text][sh]<nobr>[BSPObject]:GetEntity( [Number]&nbsp;index )         |[Table]  |Returns the raw entity data said entity.
@@ -74,6 +76,7 @@ The BSP Parser offers a lot of map-functions and data.
 </details>
 
 <details><summary>BSPObject Geometric Functions. (WIP)</summary>
+
 |BSPObject StaticProp Functions                                                      | Returns   | Description |
 |----------------------------------------------------------------------------|-------|-----------------|
 <nobr>![alt text][sh]<nobr>[BSPObject]:GetEdges()                               |[Table]  |Returns all edges
