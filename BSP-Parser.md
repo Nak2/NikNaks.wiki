@@ -102,5 +102,5 @@ The BSP Parser offers a lot of map-functions and data.
 [Color]: https://wiki.facepunch.com/gmod/Color
 [nil]: https://wiki.facepunch.com/gmod/nil
 [ByteBuffer]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
-[BSPObject]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
+[BSPObject]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-parser
 [StaticProp]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
