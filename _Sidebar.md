@@ -6,7 +6,7 @@
 - **[ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)**
 - **[BSP Parser](https://github.com/Nak2/NikNaks/wiki/BSP-Parser)**
    - **[Static Props](https://github.com/Nak2/NikNaks/wiki/Static-Props)**
-- **PathFinding**
+- **[PathFinding](https://github.com/Nak2/NikNaks/wiki/PathFinding)**
   - **LPathFollower**
   - **NodeGraph**
   - **NNN ( NikNaks Navigation )**
