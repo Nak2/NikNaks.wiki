@@ -1,5 +1,4 @@
-## <a name="ByteBuffer">ByteBuffer
-ByteBuffers are written in pure Lua, similar to file-objects and store their data in a 32-bit number-array. <br>
+<a name="ByteBuffer">ByteBuffers</a> are written in pure Lua, similar to file-objects and store their data in a 32-bit number-array. <br>
 They offer up to 80x the speed of regular file I/O operations and has multiple additional features and can read/write at the same time.
 
 > ***Note:** ByteBuffers are generally slower regarding strings. They're therefore best utilized for parsing data.
