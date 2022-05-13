@@ -82,6 +82,8 @@ options.ClimbMultiplier = 1.2
 Notes are points placed on the NodeGraph that NPC's can pathfind to.
 <details><summary>Node Functions</summary>
 
+> **Note:** HintData are stored as a table on the node with the key "hint": [ain_node].hint
+
 |Node Functions                                                                        | Returns     | Description |
 |------------------------------------------------------------------|---------|-----------------|
 <nobr>![alt text][sh]<nobr>[ain_node]:IsNodeType( NODE_TYPE )      |[Boolean]|Returns true if the node_type match.
@@ -91,12 +93,12 @@ Notes are points placed on the NodeGraph that NPC's can pathfind to.
 <nobr>![alt text][sh]<nobr>[ain_node]:GetID()                      |[Number] |Returns the node ID
 <nobr>![alt text][sh]<nobr>[ain_node]:GetInfo()                    |[Number] |Returns the node info.
 <nobr>![alt text][sh]<nobr>[ain_node]:GetMoveType()                |[Number] |Returns the move-type to this node.
-<nobr>![alt text][sh]<nobr>[ain_node]:GetPos(, hull )              |[Vector] |Returns the node position
+<nobr>![alt text][sh]<nobr>[ain_node]:GetPos( Hull )               |[Vector] |Returns the node position
 <nobr>![alt text][sh]<nobr>[ain_node]:GetType()                    |NODE_TYPE|Returns the node type
 <nobr>![alt text][sh]<nobr>[ain_node]:GetYaw()                     |[Number] |Returns the node YAW
 <nobr>![alt text][sh]<nobr>[ain_node]:GetZone()                    |[Number] |Returns the node zone. It should match any notes connected to this one.
-<nobr>![alt text][sh]<nobr>[ain_node]:IsValid()                    |[Boolean]    |Returns true if the node is valid.
-<nobr>![alt text][sh]<nobr>[ain_node]:RemoveFromClosedList()       |       |Removes the node from the closed list.
+<nobr>![alt text][sh]<nobr>[ain_node]:IsValid()                    |[Boolean]|Returns true if the node is valid.
+<nobr>![alt text][sh]<nobr>[ain_node]:RemoveFromClosedList()       |         |Removes the node from the closed list.
 
 </details>
 
