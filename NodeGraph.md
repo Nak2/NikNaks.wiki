@@ -9,10 +9,12 @@
 * AIN_ERROR_VERSIONNUM
 * AIN_ERROR_ZONEPATCH 	( This just indecates there was zone-errors in the AIN file, and they got patched )
 
+```
 There are 3 valid node types:
 * NODE_TYPE_GROUND
 * NODE_TYPE_AIR
 * NODE_TYPE_CLIMB
+```
 
 <details><summary>Hull and CAP / Move Enums</summary>
 
@@ -52,8 +54,8 @@ options.ClimbMultiplier = 1.2
 |PathFind Functions                                                                        | Returns     | Description |
 |----------------------------------------------------------------------------|-------------|-----------------|
 <nobr>![alt text][sh]<nobr>[NodeGraph]:CanMaybeReach( [Vector] start_pos, [Vector] end_pos, NODE_TYPE = NODE_TYPE_GROUND, HULL = HULL_HUMAN, [Number] MaxDistance = [nil] )|[Boolean]|A cheap lookup function. Checks to see if we can reach the position using nearby nodes.
-<nobr>![alt text][sh]<nobr>[NodeGraph]:PathFind( [Vector] start_pos, [Vector] end_pos, NODE_TYPE = NODE_TYPE_GROUND, [Table] options = {}, HULL = HULL_HUMAN, [Function] generator = [nil] )|[LPathFollower] or [boolean]|A* pathfinding using the NodeGraph. Will return false if unable to create a path.
-<nobr>![alt text][sh]<nobr>[NodeGraph]:PathFindASync( [Vector] start_pos, [Vector] end_pos, callback, NODE_TYPE = NODE_TYPE_GROUND, [Table] options = {}, HULL = HULL_HUMAN, generator = [nil] )|       |A* pathfinding using the NodeGraph. Returns the result in the callback. Calculates 20 paths pr tick.
+<nobr>![alt text][sh]<nobr>[NodeGraph]:PathFind( [Vector] start_pos, [Vector] end_pos, NODE_TYPE = NODE_TYPE_GROUND, [Table] options = [nil], HULL = HULL_HUMAN, [Function] generator = [nil] )|[LPathFollower] or [boolean]|A* pathfinding using the NodeGraph. Will return false if unable to create a path.
+<nobr>![alt text][sh]<nobr>[NodeGraph]:PathFindASync( [Vector] start_pos, [Vector] end_pos, callback, NODE_TYPE = NODE_TYPE_GROUND, [Table] options = [nil], HULL = HULL_HUMAN, generator = [nil] )|       |A* pathfinding using the NodeGraph. Returns the result in the callback. Calculates 20 paths pr tick.
 
 </details>
 
