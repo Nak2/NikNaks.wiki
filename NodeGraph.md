@@ -50,6 +50,7 @@ options.BitCapability = CAP_MOVE_GROUND or CAP_MOVE_FLY, depending on NODE_TYPE
 options.JumpMultiplier = 1.4
 options.ClimbMultiplier = 1.2
 ```
+> You can make your own generator to tell how the pathfind should be made:<br>generator( [ain_node] current, [ain_node] neighbor, CAP_MOVE, BitCapability, [Number] NormalCost  )
 
 |PathFind Functions                                                                        | Returns     | Description |
 |----------------------------------------------------------------------------|-------------|-----------------|
