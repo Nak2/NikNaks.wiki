@@ -1,4 +1,3 @@
-## PathFinding
 NNN features two different types of systems where both returns a [LPathFollow]() object.<br>
 This allows you to choose between the two systems or swap at will.
 
@@ -15,7 +14,7 @@ The system are also able to pull down hint-nodes, self-patch zone errors and mor
 * AIN_ERROR_VERSIONNUM
 * AIN_ERROR_ZONEPATCH 	( This just indecates there was zone-errors in the AIN file, and they got patched )
 
-##### All NodeGraph functions.
+#### All NodeGraph functions.
 
 ### NNN ( NikNaks Navigation )
 An alternative to NAV.
@@ -31,7 +30,7 @@ It is up to 99% smaller filesize than NAV, has more features, allows for flying 
 
 > **Note:** Generating NNN won't make it save. You need to run NNN_Mesh:Save() on it.
 
-##### All NNN functions.<br>
+#### All NNN functions<br>
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
@@ -39,8 +38,5 @@ It is up to 99% smaller filesize than NAV, has more features, allows for flying 
 
 [String]: https://wiki.facepunch.com/gmod/string
 [nil]: https://wiki.facepunch.com/gmod/nil
-[ByteBuffer]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
-[BSPObject]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
-[StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
 [NodeGraph]: wip
 [NNN_Mesh]: wip
