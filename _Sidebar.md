@@ -3,11 +3,11 @@
 
 ***
 ## Features:
-- **[ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)**
-- **[BSP Parser](https://github.com/Nak2/NikNaks/wiki/BSP-Parser)**
-   - **[Static Props](https://github.com/Nak2/NikNaks/wiki/Static-Props)**
-- **[PathFinding](https://github.com/Nak2/NikNaks/wiki/PathFinding)**
-  - **[LPathFollower](https://github.com/Nak2/NikNaks/wiki/LPathFollower)**
-  - **NodeGraph**
+- **[ByteBuffer](ByteBuffer)**
+- **[BSP Parser](BSP-Parser)**
+   - **[Static Props](Static-Props)**
+- **[PathFinding](PathFinding)**
+  - **[LPathFollower](LPathFollower)**
+  - **[NodeGraph](NodeGraph)**
   - **NNN ( NikNaks Navigation )**
 - **Extended functions**
