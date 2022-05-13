@@ -16,7 +16,7 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 
 |ByteBuffer functions                                                           |Returns| Description     |
 |-------------------------------------------------------------------------------|-------|-----------------|
-<nobr>![alt text][sh]<nobr>[ByteBuffer]:Write( [String]&nbsp;str )              |       |Write data
+<nobr>![alt text][sh]<nobr>[ByteBuffer]:Write( [String]&nbsp;data )             |       |Write data
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:Read( [Number]&nbsp;length )            |[String] |Read Data / String
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:Size()                                  |[Number] |Returns the size of data.
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:Tell( [Boolean]&nbsp;useWTeller&nbsp;=&nbsp;false )        |[Number] |Returns the position of the teller / writter.
@@ -25,8 +25,7 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:Skip( [Number]&nbsp;amount )            |self     |Skips x amount of bytes for the teller.
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:SaveToFile( [String]&nbsp;fileName, [Boolean]&nbsp;lzma&nbsp;=&nbsp;false )|[Boolean]|Saves the buffer to a file within the data folder and returns true if successful.
 
-<details>
-  <summary>List of Signed Number functions</summary>
+<details><summary>List of Signed Number functions</summary>
 
 |ByteBuffer Signed functions                                                    |Returns| Description     |
 |-------------------------------------------------------------------------------|-------|-----------------|
@@ -54,8 +53,7 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:ReadSnort()                             |[Number], [Number], [Number], [Number] |Reads 4 snorts
 </details>
 
-<details>
-  <summary>List of Structure functions</summary>
+<details><summary>List of Structure functions</summary>
 
 |ByteBuffer Structure functions                                                 |Returns| Description   |
 |-------------------------------------------------------------------------------|-------|-----------------|
