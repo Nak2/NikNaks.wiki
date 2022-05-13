@@ -8,10 +8,10 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 
 |Functions                                                                      | Returns     | Description |
 |-------------------------------------------------------------------------------|-------|-----------------|
-<nobr>![alt text][sh]<nobr>ByteBuffer( [String]?&nbsp;data )                    |[ByteBuffer]|Creates a string buffer.
-<nobr>![alt text][sh]<nobr>ByteBuffer.Create( [String]?&nbsp;data )             |[ByteBuffer]|Creates a string buffer.
-<nobr>![alt text][sh]<nobr>ByteBuffer.IntToString( [Number]&nbsp;int, [Number]&nbsp;bytes )|[String] |Converts an int into into a string.
+<nobr>![alt text][sh]<nobr>ByteBuffer( [String]&nbsp;data&nbsp;=&nbsp;[nil] )             |[ByteBuffer]|Creates a string buffer.
+<nobr>![alt text][sh]<nobr>ByteBuffer.Create( [String]&nbsp;data&nbsp;=&nbsp;[nil] )             |[ByteBuffer]|Creates a string buffer.
 <nobr>![alt text][sh]<nobr>ByteBuffer.OpenFile( [String]&nbsp;fileName, [String]&nbsp;gamePath, [Boolean]&nbsp;lzma )|[ByteBuffer]|Same as file.Open, but returns it as a bytebuffer.
+<nobr>![alt text][sh]<nobr>ByteBuffer.IntToString( [Number]&nbsp;int, [Number]&nbsp;bytes )|[String] |Converts an int into into a string.
 <nobr>![alt text][sh]<nobr>ByteBuffer.StringToInt( [String]&nbsp;str )          |[Number] |Converts a max 4 char string into an int.
 
 |ByteBuffer functions                                                           |Returns| Description     |
@@ -107,4 +107,5 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 [Angle]: https://wiki.facepunch.com/gmod/Angle
 [Vector]: https://wiki.facepunch.com/gmod/Vector
 [Color]: https://wiki.facepunch.com/gmod/Color
+[nil]: https://wiki.facepunch.com/gmod/nil
 [ByteBuffer]: ByteBuffer
