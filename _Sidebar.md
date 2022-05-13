@@ -1,10 +1,10 @@
-## Nik Naks Wiki
+# Nik Naks Wiki
 - **[Home](https://github.com/Nak2/NikNaks/wiki)**
 
 ***
-### Features:
+## Features:
 - **[ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)**
-- **BSP Parser**
+- **[BSP Parser](https://github.com/Nak2/NikNaks/wiki/BSP-Parser)**
    - **Static Props**
 - **PathFinding**
   - **LPathFollower**
