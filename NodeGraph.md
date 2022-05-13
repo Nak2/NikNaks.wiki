@@ -143,6 +143,7 @@ Notes are points placed on the NodeGraph that NPC's can pathfind to.
 [NodeGraph]: NodeGraph
 [ain_node]: NodeGraph#Nodes
 [ByteBuffer]: ByteBuffer
+[LPathFollower]: LPathFollower
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
