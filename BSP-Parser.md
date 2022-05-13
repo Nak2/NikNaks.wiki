@@ -111,4 +111,4 @@ The BSP Parser offers a lot of map-functions and data.
 [nil]: https://wiki.facepunch.com/gmod/nil
 [ByteBuffer]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
 [BSPObject]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-parser
-[StaticProp]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
+[StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
