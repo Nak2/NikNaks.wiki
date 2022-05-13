@@ -4,9 +4,12 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 
 > ***Note:** ByteBuffers are generally slower regarding strings. They're therefore best utilized for parsing data.
 
+
+
 |Functions                                                                      | Returns     | Description |
 |-------------------------------------------------------------------------------|-------|-----------------|
-<nobr>![alt text][sh]<nobr>ByteBuffer.Create( [String]?&nbsp;data )              |[ByteBuffer]|Creates a string buffer.
+<nobr>![alt text][sh]<nobr>ByteBuffer( [String]?&nbsp;data )                    |[ByteBuffer]|Creates a string buffer.
+<nobr>![alt text][sh]<nobr>ByteBuffer.Create( [String]?&nbsp;data )             |[ByteBuffer]|Creates a string buffer.
 <nobr>![alt text][sh]<nobr>ByteBuffer.IntToString( [Number]&nbsp;int, [Number]&nbsp;bytes )|[String] |Converts an int into into a string.
 <nobr>![alt text][sh]<nobr>ByteBuffer.OpenFile( [String]&nbsp;fileName, [String]&nbsp;gamePath, [Boolean]&nbsp;lzma )|[ByteBuffer]|Same as file.Open, but returns it as a bytebuffer.
 <nobr>![alt text][sh]<nobr>ByteBuffer.StringToInt( [String]&nbsp;str )          |[Number] |Converts a max 4 char string into an int.
@@ -24,6 +27,7 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 
 <details>
   <summary>List of Signed Number functions</summary>
+
 |ByteBuffer Signed functions                                                    |Returns| Description     |
 |-------------------------------------------------------------------------------|-------|-----------------|
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:WriteLong( [Number]&nbsp;int32 )        |       |Writes a 32bit number (-2147483648, 2147483647)
@@ -34,8 +38,8 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:ReadSignedByte()                        |[Number] |Reads a 8bit number )
 </details>
 
-<details>
-  <summary>List of Unsigned Number functions</summary>
+<details><summary>List of Unsigned Number functions</summary>
+
 |ByteBuffer Unsigned functions                                                  |Returns| Description   |
 |-------------------------------------------------------------------------------|-------|-----------------|
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:WriteULong( [Number]&nbsp;int32 )       |       | Writes a 32bit number (0, 4294967295)
@@ -52,6 +56,7 @@ They offer up to 80x the speed of regular file I/O operations and has multiple a
 
 <details>
   <summary>List of Structure functions</summary>
+
 |ByteBuffer Structure functions                                                 |Returns| Description   |
 |-------------------------------------------------------------------------------|-------|-----------------|
 <nobr>![alt text][sh]<nobr>[ByteBuffer]:WriteBool( [Boolean]&nbsp;bool )        |       |Writes a boolean ( Takes up to 1 byte )
