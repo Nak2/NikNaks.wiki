@@ -23,14 +23,14 @@ asset(NikNaks, "This addon requires NikNaks to run!" )
 ```
 #### New Features and Functions:
 -------------------
-* ###### ByteBuffer
-* ###### BSP Parser
-* * ###### StaticProps
-* ###### PathFinding
-* * ###### LPathFollower
-* * ###### NodeGraph
-* * ###### NNN ( NikNaks Navigation )
-* ###### Extended functions
+* ##### [ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)
+* ##### BSP Parser
+* * ##### StaticProps
+* ##### PathFinding
+* * ##### LPathFollower
+* * ##### NodeGraph
+* * ##### NNN ( NikNaks Navigation )
+* ##### Extended functions
 
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
