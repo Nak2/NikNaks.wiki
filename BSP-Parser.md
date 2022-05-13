@@ -3,7 +3,12 @@ The BSP Parser offers a lot of map-functions and data.
 
 |Map Functions                                                               | Returns   | Description |
 |----------------------------------------------------------------------------|-------|-----------------|
-<nobr>![alt text][sh]<nobr>Map.ReadBSP( [String]&nbsp;fileName&nbsp;=[nil] ) |[BSPObject]|Reads the BSP file and returns it as an object. If no file given, it will return the current map.
+<nobr>![alt text][sh]<nobr>Map.ReadBSP( [String]&nbsp;fileName&nbsp;=[nil] ) |[BSPObject], BSP_ERROR_CODE|Reads the BSP file and returns it as an object. If no file given, it will return the current map.
+
+* BSP_ERROR_FILECANTOPEN
+* BSP_ERROR_NOT_BSP
+* BSP_ERROR_TOO_NEW
+* BSP_ERROR_FILENOTFOUND
 
 <details><summary>Map Alias Functions. ( These are the same as mostly BSPObject.Functions for the current map )</summary>
 
