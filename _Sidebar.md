@@ -5,7 +5,7 @@
 ## Features:
 - **[ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)**
 - **[BSP Parser](https://github.com/Nak2/NikNaks/wiki/BSP-Parser)**
-   - **Static Props**
+   - **[Static Props](https://github.com/Nak2/NikNaks/wiki/Static-Props)**
 - **PathFinding**
   - **LPathFollower**
   - **NodeGraph**
