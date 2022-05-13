@@ -20,7 +20,7 @@ The system are also able to pull down hint-nodes, self-patch zone errors and mor
 An alternative to NAV.
 It is up to 99% smaller filesize than NAV, has more features, allows for flying NPCs and fully Lua based.
 
-> **Note:** Still WIP
+> :warning: Still WIP and might have some bugs.
 
 |Functions                                                                   | Returns     | Description |
 |----------------------------------------------------------------------------|-------|-----------------|
