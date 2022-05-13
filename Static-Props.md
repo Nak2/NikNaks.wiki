@@ -1,4 +1,3 @@
-## Static Props
 Static Props are models baked into the map. These objects can't move, animate or be retrieved by other means.
 
 > **Note:** These objects created by [Map.ReadBSP](https://github.com/Nak2/NikNaks/wiki/BSP-Parser) are only a reference to the object within the mapfile.
@@ -34,7 +33,7 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Vector]: https://wiki.facepunch.com/gmod/Vector
 [Color]: https://wiki.facepunch.com/gmod/Color
 [nil]: https://wiki.facepunch.com/gmod/nil
-[ByteBuffer]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
-[BSPObject]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
-[StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
+[ByteBuffer]: ByteBuffer
+[BSPObject]: BSP-Parser#bsp-parser
+[StaticProp]: Static-Props
 
