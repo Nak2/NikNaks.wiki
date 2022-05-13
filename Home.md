@@ -1,9 +1,9 @@
-## Welcome to the NikNaks wiki!
+# Welcome to the NikNaks wiki!
 
 All code and functions within the library are ![alt text][sh]Shared and therefore works on both the ![alt text][sv]Server and ![alt text][cl]Client.<br>
 > ***Note:** Some data might deviate, if the files are different. I.e. .lmp (Lump Files) files will not be send to the ![alt text][cl]Client.
 
-#### Load Order
+### Load Order
 -----------------
 NikNak's by default tries to be first addon loaded, by being in the front of the loading-order. <br>
 Here are two examples on how to detect NikNaks and to check if it is loaded:
@@ -21,16 +21,16 @@ end
 -- Throws an error if NikNaks isn't loaded.
 asset(NikNaks, "This addon requires NikNaks to run!" )
 ```
-#### New Features and Functions:
+### New Features and Functions:
 -------------------
-* ##### [ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)
-* ##### BSP Parser
-* * ##### StaticProps
-* ##### PathFinding
-* * ##### LPathFollower
-* * ##### NodeGraph
-* * ##### NNN ( NikNaks Navigation )
-* ##### Extended functions
+* #### [ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)
+* #### BSP Parser
+* * #### StaticProps
+* #### PathFinding
+* * #### LPathFollower
+* * #### NodeGraph
+* * #### NNN ( NikNaks Navigation )
+* #### Extended functions
 
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
