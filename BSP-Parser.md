@@ -1,4 +1,3 @@
-## BSP Parser
 The BSP Parser offers a lot of map-functions and data.
 
 |Map Functions                                                               | Returns   | Description |
@@ -109,6 +108,6 @@ The BSP Parser offers a lot of map-functions and data.
 [Vector]: https://wiki.facepunch.com/gmod/Vector
 [Color]: https://wiki.facepunch.com/gmod/Color
 [nil]: https://wiki.facepunch.com/gmod/nil
-[ByteBuffer]: https://github.com/Nak2/NikNaks/wiki/ByteBuffer
-[BSPObject]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-parser
-[StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
+[ByteBuffer]: ByteBuffer
+[BSPObject]: BSP-Parser#bsp-parser
+[StaticProp]: Static-Props
