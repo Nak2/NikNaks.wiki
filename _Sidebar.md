@@ -3,7 +3,7 @@
 
 ***
 ### Features:
-- **[ByteBuffer](https://github.com/Nak2/NikNaks/ByteBuffer)**
+- **[ByteBuffer](https://github.com/Nak2/NikNaks/wiki/ByteBuffer)**
 - **BSP Parser**
    - **Static Props**
 - **PathFinding**
