@@ -9,5 +9,5 @@
 - **[PathFinding](PathFinding)**
   - **[LPathFollower](LPathFollower)**
   - **[NodeGraph](NodeGraph)**
-  - **NNN ( NikNaks Navigation )**
+  - **NikNav ( NikNaks Navigation )**
 - **Extended functions**
