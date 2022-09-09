@@ -1,5 +1,6 @@
 # Nik Naks Wiki
 - **[Home](https://github.com/Nak2/NikNaks/wiki)**
+- **[Getting started](https://github.com/Nak2/NikNaks/wiki/Getting-started)**
 
 ***
 ## Features:
