@@ -1,5 +1,3 @@
-# Welcome to the NikNaks wiki!
-
 All code and functions within the library are ![alt text][sh]Shared and therefore works on both the ![alt text][sv]Server and ![alt text][cl]Client.<br>
 > ***Note:** Some data might deviate, if the files are different. I.e. .lmp (Lump Files) files will not be send to the ![alt text][cl]Client.
 
