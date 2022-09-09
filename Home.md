@@ -5,31 +5,17 @@ All code and functions within the library are ![alt text][sh]Shared and therefor
 
 ### Load Order
 -----------------
-NikNak's by default tries to be first addon loaded, by being in the front of the loading-order. <br>
-Here are two examples on how to detect NikNaks and to check if it is loaded:
-```Lua
--- Makes sure NikNaks is loaded, and throws an error if it can't find the files.
-if not NikNaks then
-	if file.Exists( "lua/autorun/!!niknaks_autorun.lua" , "GAME" ) then
-    	include( "autorun/!!niknaks_autorun.lua" )
-    else
-    	error( "This addon requires NikNaks to run!" )
-    end	
-end
-```
-```Lua
--- Throws an error if NikNaks isn't loaded.
-asset(NikNaks, "This addon requires NikNaks to run!" )
-```
+NikNak's is a module and therefore won't load by default. Addons need to use the "require" function to load NikNaks.<br>
+You can read more about it here: [Getting started](https://github.com/Nak2/NikNaks/wiki/Getting-started)
+
 ### New Features and Functions:
 -------------------
-* #### [ByteBuffer](ByteBuffer)
-* #### [BSP Parser](BSP-Parser)
-* * #### [StaticProps](Static-Props)
-* #### [PathFinding](PathFinding)
-* * #### [LPathFollower](LPathFollower)
-* * #### [NodeGraph](NodeGraph)
-* * #### NNN ( NikNaks Navigation )
+* #### [BitBuffer]()
+* #### [BSP Parser]()
+* * #### [StaticProps]()
+* #### [PathFinding]()
+* * #### [LPathFollower]()
+* * #### [NodeGraph]()
 * #### Extended functions
 
 
