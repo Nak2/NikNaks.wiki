@@ -79,4 +79,4 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 [Function]: https://wiki.facepunch.com/gmod/function
 [Color]: https://wiki.facepunch.com/gmod/Color
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/Bitbuffer
-[?]: https://github.com/Nak2/NikNaks/wiki/Getting-started "?"
+[?]: https://github.com/Nak2/NikNaks/wiki/Getting-started
