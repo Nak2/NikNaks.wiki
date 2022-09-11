@@ -1,11 +1,11 @@
 # Welcome to the NikNaks wiki!
-All code and functions within the library are ![alt text][sh]Shared and therefore works on both the ![alt text][sv] Server and ![alt text][cl] Client.<br>
+All code and functions within the library are ![alt text][sh] Shared and therefore works on both the ![alt text][sv] Server and ![alt text][cl] Client.<br>
 > ***Note:** Some data might deviate, if the files are different. I.e. .lmp (Lump Files) files will not be send to the ![alt text][cl] Client.
 
 ### Load Order
 -----------------
 NikNak's is a module and therefore won't load by default. Addons need to use the "require" function to load NikNaks.<br>
-You can read more about it here: [Getting started](https://github.com/Nak2/NikNaks/wiki/Getting-started)
+You can read more about it here and how to get started: [Getting started](https://github.com/Nak2/NikNaks/wiki/Getting-started)
 
 ### New Features and Functions:
 -------------------
