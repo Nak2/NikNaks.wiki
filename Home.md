@@ -9,8 +9,8 @@ You can read more about it here and how to get started: [Getting started](https:
 
 ### New Features and Functions:
 -------------------
-* #### [BitBuffer]()
-* #### [BSP Parser]()
+* #### [BitBuffer](https://github.com/Nak2/NikNaks/wiki/BitBuffer)
+* #### [BSP Parser](https://github.com/Nak2/NikNaks/wiki/BSP-Parser)
 * * #### [StaticProps]()
 * #### [PathFinding]()
 * * #### [LPathFollower]()
