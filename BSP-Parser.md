@@ -16,6 +16,7 @@ local ents = NikNaks.CurrentMap:GetEntities()
 * BSP_ERROR_TOO_NEW
 * BSP_ERROR_FILENOTFOUND
 
+<br>
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
@@ -53,8 +54,8 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[Boolean]|[BSPObject]:HasSkyBox()|Returns true if the map has a 3D skybox.|
 |[Vector]|[BSPObject]:GetSkyBoxPos()|Returns the skybox position. Returns [0,0,0] if none are found.|
 |[Number]|[BSPObject]:GetSkyBoxScale()|Returns the skybox scale. Returns 1 if none are found.|
-|[Vector]|meta:WorldToSkyBox(&nbsp;[Vector] vec&nbsp;)| Returns a position in the skybox that matches the one in the world.|
-|[Vector]|meta:SkyBoxToWorld(&nbsp;[Vector] vec&nbsp;)| Returns a position in the world that matches the one in the skybox.|
+|[Vector]|[BSPObject]:WorldToSkyBox(&nbsp;[Vector] vec&nbsp;)| Returns a position in the skybox that matches the one in the world.|
+|[Vector]|[BSPObject]:SkyBoxToWorld(&nbsp;[Vector] vec&nbsp;)| Returns a position in the world that matches the one in the skybox.|
 |[Boolean]|[BSPObject]:IsRenderingSkyboxAtPosition(&nbsp;[Vector] position&nbsp;)|Returns true if the skybox is rendering at this position. Note: Seems to be true in EP2 and beyond regardless of position.|
 |[Vector], [Vector]|[BSPObject]:GetSkyboxSize()|Returns the min-/max size of the skybox.|
 
