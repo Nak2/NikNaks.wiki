@@ -58,7 +58,7 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 ||[BitBuffer]:WriteColor(&nbsp;[Color] color&nbsp;)|Writes a 32bit color|
 |[Color]|[BitBuffer]:ReadColor()|Reads a 32bit color|
 ||[BitBuffer]:WriteTable(&nbsp;[Table] tab&nbsp;)|Writes a table|
-|[Table]|[BitBuffer]:ReadTable()|Writes a table|
+|[Table]|[BitBuffer]:ReadTable()|Reads a table|
 ||[BitBuffer]:WriteType(&nbsp;[any] obj&nbsp;)|Writes a type using a byte as TYPE_ID.|
 |[any]|[BitBuffer]:ReadType()|Reads a type using a byte as TYPE_ID.|
 ||[BitBuffer]:WriteStringNull(&nbsp;[String] str&nbsp;)|Writes a string using a nullbyte at the end. Note: Will remove all nullbytes given.|
