@@ -3,8 +3,8 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[BitBuffer]|NikNaks.BitBuffer(&nbsp;[String]/[Table] data, [Bool](Bool)[?](?) little_endian&nbsp;)|Creates a new BitBuffer.|
-|[BitBuffer]|NikNaks.BitBuffer.OpenFile(&nbsp;[String] fileName, [String](String)[?](?) gamePath, [Bool](Bool)[?](?) lzma, [Bool](Bool)[?](?) little_endian&nbsp;)|Same as file.Open, but returns it as a bitbuffer. little_endian is true by default.|
+|[BitBuffer]|NikNaks.BitBuffer(&nbsp;[String]/[Table] data, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) little_endian&nbsp;)|Creates a new BitBuffer.|
+|[BitBuffer]|NikNaks.BitBuffer.OpenFile(&nbsp;[String] fileName, [String](String)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) gamePath, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) lzma, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) little_endian&nbsp;)|Same as file.Open, but returns it as a bitbuffer. little_endian is true by default.|
 |[Number]|NikNaks.BitBuffer.StringToInt(&nbsp;[String] str&nbsp;)|Takes a string of 1-4 charectors and converts it into a Little-Endian int|
 |[String]|NikNaks.BitBuffer.IntToString(&nbsp;[Number] int&nbsp;)|Takes an Little-Endian number and converts it into a 4 char-string|
 
@@ -62,7 +62,7 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 ||[BitBuffer]:WriteType(&nbsp;[any] obj&nbsp;)|Writes a type using a byte as TYPE_ID.|
 |[any]|[BitBuffer]:ReadType()|Reads a type using a byte as TYPE_ID.|
 ||[BitBuffer]:WriteStringNull(&nbsp;[String] str&nbsp;)|Writes a string using a nullbyte at the end. Note: Will remove all nullbytes given.|
-|[String]|[BitBuffer]:ReadStringNull(&nbsp;[Number](Number)[?](?) maxLength&nbsp;)|Reads a string using a nullbyte at the end. Note: ReadStringNull is a bit slower than ReadString.|
+|[String]|[BitBuffer]:ReadStringNull(&nbsp;[Number](Number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) maxLength&nbsp;)|Reads a string using a nullbyte at the end. Note: ReadStringNull is a bit slower than ReadString.|
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
