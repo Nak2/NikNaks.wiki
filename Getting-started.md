@@ -1,6 +1,12 @@
 NikNaks is build to work with multiple addons. It should only be loaded once, as some features like the map-geometry can be a memory-hog.
 That is why it is build as a module.
 
+#### Installing
+
+NikNaks should be treated as an addon you add to your collection.
+
+#### How to use
+
 You can use the *require* function load modules, in this case NikNaks.
 ```lua
 require("niknaks")
