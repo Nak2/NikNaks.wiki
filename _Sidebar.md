@@ -4,7 +4,7 @@
 
 ***
 ## Features:
-- **[ByteBuffer](ByteBuffer)**
+- **[BitBuffer](BitBuffer)**
 - **[BSP Parser](BSP-Parser)**
    - **[Static Props](Static-Props)**
 - **[PathFinding](PathFinding)**
