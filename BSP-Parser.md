@@ -9,7 +9,7 @@ local ents = NikNaks.CurrentMap:GetEntities()
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[BSPObject], BSP_ERROR_CODE |NikNaks.Map(&nbsp;[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) fileName&nbsp;)|Reads the BSP file and returns it as an object. If no fileName given, will read the current map.|
+|[BSPObject](BSP-Parser#bsp-parser)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters), BSP_ERROR_CODE |NikNaks.Map(&nbsp;[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) fileName&nbsp;)|Reads the BSP file and returns it as an object. If no fileName given, will read the current map.|
 
 * BSP_ERROR_FILECANTOPEN
 * BSP_ERROR_NOT_BSP
