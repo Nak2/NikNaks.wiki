@@ -117,6 +117,53 @@ Note that the engine control what Cubemap-texture is being used. See more here: 
 |[Number] size|[CubeMap]:GetSize()|Returns the size of the Cubemap.
 
 </details>
+<details><summary><h3 id="header">BSP VisLeafs & Node Data</h2></summary>
+
+BSP maps (and older games) separate the map volume into a branch of "clusters" of visible surfaces. These clusters are made from `Nodes` and `VisLeafs` (Also known as `Leafs`).<br>
+VisLeafs are used primarily by the Rendering Engine to determine (before rendering each frame) which areas of the map might need to be rendered on screen. See more: https://developer.valvesoftware.com/wiki/Visleaf
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Table]|[BSPObject]:GetNodes()|Returns a list of Node-Data.|
+|[Table]|[BSPObject]:GetLeafs()|Returns a list of VisLeaf objects.|
+|[Table]|[BSPObject]:GetLeafWaterData()|Returns a list of VisLeafs-Waterdata.|
+|[Number]|[BSPObject]:GetLeafsNumClusters()|Returns the number of VisLeafs-Clusters.|
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Number]|[VisLeaf]:GetIndex()|Returns the index of the VisLeaf.
+|[Number]|[VisLeaf]:GetArea()|Returns the area of the VisLeaf.
+|[Number]|[VisLeaf]:GetContents()|Returns the [Contents Flags](https://wiki.facepunch.com/gmod/Enums/CONTENTS) of the VisLeaf.
+|[Boolean]|[VisLeaf]:HasContents([Number] ContentsFlag)|Returns true if the VisLeaf has said [Contents Flags](https://wiki.facepunch.com/gmod/Enums/CONTENTS).
+|[Boolean]|[VisLeaf]:HasSkyboxInPVS()|Returns true if the VisLeaf's PVS will render a 3D skybox within it.
+|[Boolean]|[VisLeaf]:Has2DSkyboxInPVS()|Returns true if the VisLeaf's PVS will render a 2D skybox within it.<br>⚠️:Seems broken since GoldSrc. Use `HasSkyboxInPVS()` instead!
+|[Boolean]|[VisLeaf]:HasWater()|Returns true if the VisLeaf's has water within it.
+|[Table](https://wiki.facepunch.com/gmod/boolean)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf]:GetWaterData()|Returns the waterdata for the Leaf, if it has any.
+|[Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf];GetWaterMaxZ()|Returns the max-height of the water the leaf is in.
+|[Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf];GetWaterMinZ()|Returns the min-height of the water the leaf is in.
+|[Boolean]|[VisLeaf]:IsOutsideMap()|Returns true if the VisLeaf's is outside the map.
+|[Number]|[VisLeaf]:GetCluster()|Returns the VisLeaf's cluster-number.
+||[VisLeaf]:DebugRender()|Debug-renders the area of the VisLeaf. (⚠️CLIENT ONLY! )
+
+</details>
+<details><summary><h3 id="header">BSP Cubemap Data</h2></summary>
+
+A Cubemap is a texture that represents a three-dimensional rendering of an area. Used for reflections.
+Note that the engine control what Cubemap-texture is being used. See more here: https://developer.valvesoftware.com/wiki/Cubemaps
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Table]|[BSPObject]:GetCubemaps()|Returns a list of Cubemap objects within the map.|
+|[CubeMap](https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[BSPObject]:FindNearestCubemap(&nbsp;[Vector] position&nbsp;)|Returns the nearest Cubemap. This can be nil as the engine only changes nearby the object.|
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Vector] position|[CubeMap]:GetPos()|Returns the position of the Cubemap.
+|[Number] index|[CubeMap]:GetIndex()|Returns the index of the Cubemap.
+|[String] texture|[CubeMap]:GetTexture()|Returns the texture the Cubemap use.
+|[Number] size|[CubeMap]:GetSize()|Returns the size of the Cubemap.
+
+</details>
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
@@ -135,3 +182,4 @@ Note that the engine control what Cubemap-texture is being used. See more here: 
 [StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/BitBuffer
 [Cubemap]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data
+[VisLeaf]:https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data
