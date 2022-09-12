@@ -35,7 +35,7 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Number] |[StaticProp]:GetFadeMaxDist()|The distance the Static Prop will stop fading and stop drawing entirely.|
 [Number] |[StaticProp]:GetForceFadeScale()|In some cases while or running in a low DXLevel, the engine will ignore FadeMax/FadeMin variables and forcibly fade the Static Prop. This variable is used to somewhat control the forced-fade-scale.|
 [Number], [Number] |[StaticProp]:GetDXLevel()|Returns the min/max DXLevel to render the Static Prop.|
-[Boolean] |[StaticProp]:HasDXLevel()|Returns true if the client is rendering the Static Prop. ( CLIENT ONLY! )|
+[Boolean] |[StaticProp]:HasDXLevel()|Returns true if the client can render the Static Prop. ( CLIENT ONLY! )|
 [Number], [Number] |[StaticProp]:GetCPULevel()|Returns the min/max CPULevelto to render the Static Prop.|
 [Number], [Number] |[StaticProp]:GetGPULevel()|Returns the min/max GPULevelto to render the Static Prop.|
 [Number], [Number] |[StaticProp]:GetLightMapResolution()|Returns the lightmapResolutionX and lightmapResolutionY. See: https://tf2maps.net/threads/guide-lightmap-optimization.33113/ for more info|
