@@ -12,6 +12,29 @@ Map-creators can store any type of data onto these entities.
 |[Table]|[BSPObject]:FindByModel(&nbsp;[String]&nbsp;model&nbsp;)|Returns a list of entity data, matching the model.|
 |[Table]|[BSPObject]:FindByClass(&nbsp;[String]&nbsp;class&nbsp;)|Returns a list of entity data, matching the class.|
 
+Some data are automatically parsed: `origin`, `angles`, `rendercolor` and a few more.
+
+Example of Entity[7] within gm_construct.bsp.
+```
+] lua_run PrintTable( NikNaks.CurrentMap:GetEntities()[7] )
+> PrintTable( NikNaks.CurrentMap:GetEntities()[7] )...
+_cone	=	40
+_exponent	=	1
+_inner_cone	=	30
+_light	=	255 255 255 400
+_lightHDR	=	-1 -1 -1 1
+_lightscaleHDR	=	1
+_quadratic_attn	=	1
+angles	=	-90.000 0.000 0.000
+classname	=	light_spot
+hammerid	=	1199
+origin	=	1600.000000 -448.000000 19.006701
+pitch	=	-90
+style	=	0
+
+```
+
+
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
 [cl]: https://i.imgur.com/Ob2t9EU.png "Client"
