@@ -1,3 +1,5 @@
+### Parameters
+
 Parameters ending with a question-mark are optional. They can be replaced a [nil](https://wiki.facepunch.com/gmod/nil) or left empty.
 
 |Returns | Functions | Description |
@@ -13,6 +15,7 @@ TestFunction( "a" )		->	"a	nil"
 ```
 
 -------
+### Return
 
 Return variables ending with a question-mark, can also be returned as a [nil](https://wiki.facepunch.com/gmod/nil) instead.
 |Returns | Functions | Description |
