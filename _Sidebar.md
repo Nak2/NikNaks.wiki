@@ -6,8 +6,11 @@
 ## Features:
 - **[BitBuffer](BitBuffer)**
 - **[BSP Parser](BSP-Parser)**
+   - **[Lump Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-lumpdata)**
    - **[Entity Data]**
    - **[Static Props](Static-Props)**
+   - **[Skybox Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-skybox-data)**
+   - **[Cubemap Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-cubemap-data)**
 - **[PathFinding](PathFinding)**
   - **[LPathFollower](LPathFollower)**
   - **[NodeGraph](NodeGraph)**
