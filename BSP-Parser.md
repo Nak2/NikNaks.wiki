@@ -16,8 +16,6 @@ local ents = NikNaks.CurrentMap:GetEntities()
 * BSP_ERROR_TOO_NEW
 * BSP_ERROR_FILENOTFOUND
 
-<br>
-
 <details open><summary><h3 id="header">BSP Main Functions</h2></summary>
 
 |Returns | Functions | Description |
