@@ -9,13 +9,20 @@ You can read more about it here and how to get started: [Getting started](https:
 
 ### New Features and Functions:
 -------------------
-* #### [BitBuffer](https://github.com/Nak2/NikNaks/wiki/BitBuffer)
-* #### [BSP Parser](https://github.com/Nak2/NikNaks/wiki/BSP-Parser)
-* * #### [StaticProps]()
-* #### [PathFinding]()
-* * #### [LPathFollower]()
-* * #### [NodeGraph]()
-* #### Extended functions
+- **[BitBuffer](BitBuffer)**
+- **[BSP Parser](BSP-Parser)**
+   - **[Lump Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-lumpdata)**
+   - **[Entity Data]**
+   - **[Static Props](Static-Props)**
+   - **[Skybox Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-skybox-data)**
+   - **[Cubemap Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-cubemap-data)**
+- **[PathFinding](PathFinding)**
+  - **[LPathFollower](LPathFollower)**
+  - **[NodeGraph](NodeGraph)**
+  - **NikNav ( NikNaks Navigation )**
+- **Extended functions**
+
+[Entity Data]: https://github.com/Nak2/NikNaks/wiki/Entity-Data
 
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
