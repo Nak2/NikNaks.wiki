@@ -2,7 +2,7 @@ Static Props are models baked into the map. These objects can't move, animate or
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-[StaticProp](StaticProp)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters#return)  |[BSPObject]:GetStaticProp(&nbsp;[Number] index)&nbsp;|Returns the Static Prop with said index.
+[StaticProp](StaticProp)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters#return)  |[BSPObject]:GetStaticProp(&nbsp;[Number] index&nbsp;)|Returns the Static Prop with said index.
 [Table]  |[BSPObject]:GetStaticProps()|Returns a list of all Static Props.|
 [Table]  |[BSPObject]:GetStaticPropModels()|Returns a list of all Static Props models used by the map.|
 [Table]  |[BSPObject]:FindStaticByModel(&nbsp;[String] model&nbsp;)|Returns a list of all Static Props matching the model.|
