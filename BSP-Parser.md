@@ -108,7 +108,7 @@ Note that the engine itself change the Cubemap and use the direct texture. See m
 |Returns | Functions | Description |
 |--------|-----------|-------------|
 |[Table]|[BSPObject]:GetCubemaps()|Returns a list of Cubemap objects within the map.|
-|[CubeMap]|[BSPObject]:FindNearestCubemap(&nbsp;[Vector] position&nbsp;)|Returns a list of Cubemap objects within the map.|
+|[CubeMap](https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[BSPObject]:FindNearestCubemap(&nbsp;[Vector] position&nbsp;)|Returns the nearest Cubemap. This can be nil as the engine only changes nearby the object.|
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
