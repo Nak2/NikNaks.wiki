@@ -9,7 +9,7 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Table]  |[BSPObject]:FindStaticInBox(&nbsp;[Vector] boxMins, [Vector] boxMaxs&nbsp;)|Returns a list of all Static Props, within the specified box.|
 [Table]  |[BSPObject]:FindStaticInSphere(&nbsp;[Vector] origin, [Number] radius&nbsp;)|Returns a list of all Static Props, within the specified sphere.|
 
-> **Note:** A lot of Static Prop variables can only be used in certain BSP versions. Therefore some of these variables will always be the default. See: https://developer.valvesoftware.com/wiki/Source_BSP_File_Format#Static_props for more info.
+> **Note:** A lot of Static Prop variables can only be used in certain versions. Therefore some of these variables will always be the default. See: https://developer.valvesoftware.com/wiki/Source_BSP_File_Format#Static_props for more info.
 
 <br>
 
@@ -41,8 +41,6 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Number], [Number] |[StaticProp]:GetLightMapResolution()|Returns the lightmapResolutionX and lightmapResolutionY. See: https://tf2maps.net/threads/guide-lightmap-optimization.33113/ for more info|
 [Nunber]|[StaticProp]:GetFlagExs()|Returns the "further" bitflags.
 [Boolean]|[StaticProp]:HasFlagEx([Number] flag)|Returns true if the Static Prop has the the "further" bitflag.
-
-
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
