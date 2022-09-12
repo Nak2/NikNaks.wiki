@@ -28,7 +28,9 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Number] |[StaticProp]:GetFlags()|Returns the flags.|
 [Boolean] |[StaticProp]:HasFlag([Number] flag)|Returns true if it has the flag.|
 [Boolean] |[StaticProp]:GetDisableX360()|Returns true if the Static Prop is disabled on X360.|
-[Vector], [Vector] |[StaticProp]:GetModelBounds()|Returns the model bounds.|
+[Vector], [Vector] |[StaticProp]:GetModelBounds()|Returns the min/max model bounds. This will be scaled with :GetScale()|
+[Vector], [Vector] |[StaticProp]:GetRenderBounds()|Returns the min/max model bounds. This will be scaled with :GetScale()|
+[Vector], [Vector] |[StaticProp]:GetModelRenderBounds()|Returns the min/max model bounds. This will be scaled with :GetScale()|
 [Number] |[StaticProp]:GetFadeMinDist()|The distance the Static Prop will start fading away.|
 [Number] |[StaticProp]:GetFadeMaxDist()|The distance the Static Prop will stop fading and stop drawing entirely.|
 [Number] |[StaticProp]:GetForceFadeScale()|In some cases while or running in a low DXLevel, the engine will ignore FadeMax/FadeMin variables and forcibly fade the Static Prop. This variable is used to somewhat control the forced-fade-scale.|
