@@ -10,6 +10,7 @@
    - **[Entity Data]**
    - **[Static Props](Static-Props)**
    - **[Skybox Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-skybox-data)**
+   - **[VisLeafs and Nodes](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data)**
    - **[Cubemap Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-cubemap-data)**
 - **[PathFinding](PathFinding)**
   - **[LPathFollower](LPathFollower)**
