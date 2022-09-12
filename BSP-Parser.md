@@ -31,9 +31,10 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[Vector], [Vector]|[BSPObject]:GetBrushBounds()|Returns the min-/max-positions where brushes are within the map.|
 |[Boolean]|[BSPObject]:IsOutsideMap(&nbsp;[Vector] position&nbsp;)|Returns true if the position is outside of the map.|
 
-- [BSP Entity Data](https://github.com/Nak2/NikNaks/wiki/Entity-Data) retrieves the Entity-Data.<br>
-- [BSP Static Props](https://github.com/Nak2/NikNaks/wiki/Static-Props) retrieves the Static-Props.
 <details><summary>BSP LumpData</summary>
+
+BSPs are build out of 64 lumps. Each lump hold a type of data. For example, the first lump (Lump 0) is always the BSP file's entity data.
+> **Note:** Use GetLumpString if you're going to parse a string. It is much faster than GetLump.
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
@@ -45,7 +46,39 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[Table]|[BSPObject]:GetGameLumpHeaders()|Returns a list of gamelumps.|
 |[BitBuffer], version, flags|[BSPObject]:GetGameLump(&nbsp;[Number] gameLumpID&nbsp;)|Returns the game lump as a bytebuffer. This will also be cached on the BSP object.|
 
-> **Note:** Use GetLumpString if you're going to parse a string. It is much faster than GetLump.
+</details>
+
+<details><summary>BSP Entity Data</summary>
+
+Map-creators can store any type of data onto these entities.
+
+> ***Note:** I think [BSPObject]:FindInX functions are slower, than ents.FindInX as the engine use a grid system.
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Table]|[BSPObject]:GetEntity(&nbsp;[Number]&nbsp;index&nbsp;)|Returns the raw entity data said entity.|
+|[Table]|[BSPObject]:FindInSphere(&nbsp;[Vector]&nbsp;origin, [Number]&nbsp;radius&nbsp;)|Returns a list of entity data, within the specified sphere.|
+|[Table]|[BSPObject]:FindInBox(&nbsp;[Vector]&nbsp;boxMins, [Vector]&nbsp;boxMaxs&nbsp;)|Returns a list of entity data, within the specified box.|
+|[Table]|[BSPObject]:FindByName(&nbsp;[String]&nbsp;name&nbsp;)|Returns a list of entity data, matching the name ( targetname ).|
+|[Table]|[BSPObject]:FindByModel(&nbsp;[String]&nbsp;model&nbsp;)|Returns a list of entity data, matching the model.|
+|[Table]|[BSPObject]:FindByClass(&nbsp;[String]&nbsp;class&nbsp;)|Returns a list of entity data, matching the class.|
+
+</details>
+
+<details><summary>BSP Static Props</summary>
+
+Static Props are models baked into the map. These objects can't move, animate or be edited by other means.
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+[StaticProp](StaticProp)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters#return)  |[BSPObject]:GetStaticProp(&nbsp;[Number] index&nbsp;)|Returns the Static Prop with said index.
+[Table]  |[BSPObject]:GetStaticProps()|Returns a list of all Static Props.|
+[Table]  |[BSPObject]:GetStaticPropModels()|Returns a list of all Static Props models used by the map.|
+[Table]  |[BSPObject]:FindStaticByModel(&nbsp;[String] model&nbsp;)|Returns a list of all Static Props matching the model.|
+[Table]  |[BSPObject]:FindStaticInBox(&nbsp;[Vector] boxMins, [Vector] boxMaxs&nbsp;)|Returns a list of all Static Props, within the specified box.|
+[Table]  |[BSPObject]:FindStaticInSphere(&nbsp;[Vector] origin, [Number] radius&nbsp;)|Returns a list of all Static Props, within the specified sphere.|
+
+See: [StaticProp] for more functions and details.
 
 </details>
 
@@ -76,5 +109,5 @@ local ents = NikNaks.CurrentMap:GetEntities()
 [Color]: https://wiki.facepunch.com/gmod/Color
 [nil]: https://wiki.facepunch.com/gmod/nil
 [BSPObject]: BSP-Parser#bsp-parser
-[StaticProp]: Static-Props
+[StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/BitBuffer
