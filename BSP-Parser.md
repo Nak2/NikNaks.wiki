@@ -128,6 +128,10 @@ VisLeafs are used primarily by the Rendering Engine to determine (before renderi
 |[Table]|[BSPObject]:GetLeafs()|Returns a list of VisLeaf objects.|
 |[Table]|[BSPObject]:GetLeafWaterData()|Returns a list of VisLeafs-Waterdata.|
 |[Number]|[BSPObject]:GetLeafsNumClusters()|Returns the number of VisLeafs-Clusters.|
+|[VisLeaf]|[BSPObject]:PointInLeaf([Number] iNode, [Vector] point)|Returns the leaf the point is within. Use 0 If unsure about iNode.
+|[VisLeaf]|[BSPObject]:PointInLeafCache([Number] iNode, [Vector] point, [VisLeaf](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) lastVisLeaf)|Returns the leaf the point is within, but allows caching by feeding the old VisLeaf. 
+|[Number]|[BSPObject]:ClusterFromPoint( [Vector] point )|Returns the cluster the point is within.
+|[Number]|[BSPObject]:ComputeDetailLeaf( [Vector] point )|Computes the leaf-id the detail is within. -1 for none.
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
