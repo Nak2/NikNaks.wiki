@@ -18,6 +18,8 @@ local ents = NikNaks.CurrentMap:GetEntities()
 
 <br>
 
+<details open><summary><h3 id="header">BSP Main Functions</h2></summary>
+
 |Returns | Functions | Description |
 |--------|-----------|-------------|
 |[String]|[BSPObject]:GetMapName()|Returns the mapname.|
@@ -31,7 +33,9 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[Vector], [Vector]|[BSPObject]:GetBrushBounds()|Returns the min-/max-positions where brushes are within the map.|
 |[Boolean]|[BSPObject]:IsOutsideMap(&nbsp;[Vector] position&nbsp;)|Returns true if the position is outside of the map.|
 
-<details><summary>BSP LumpData</summary>
+</details>
+
+<details><summary><h3 id="header">BSP LumpData</h2></summary>
 
 BSPs are build out of 64 lumps. Each lump hold a type of data. For example, the first lump (Lump 0) is always the BSP file's entity data.
 > **Note:** Use GetLumpString if you're going to parse a string. It is much faster than GetLump.
@@ -47,8 +51,7 @@ BSPs are build out of 64 lumps. Each lump hold a type of data. For example, the 
 |[BitBuffer], version, flags|[BSPObject]:GetGameLump(&nbsp;[Number] gameLumpID&nbsp;)|Returns the game lump as a bytebuffer. This will also be cached on the BSP object.|
 
 </details>
-
-<details><summary>BSP Entity Data</summary>
+<details><summary><h3 id="header">BSP Entity Data</h2></summary>
 
 Map-creators can store any type of data onto these entities.
 
@@ -64,8 +67,7 @@ Map-creators can store any type of data onto these entities.
 |[Table]|[BSPObject]:FindByClass(&nbsp;[String]&nbsp;class&nbsp;)|Returns a list of entity data, matching the class.|
 
 </details>
-
-<details><summary>BSP Static Props</summary>
+<details><summary><h3 id="header">BSP Static Props</h2></summary>
 
 Static Props are models baked into the map. These objects can't move, animate or be edited by other means.
 
@@ -78,11 +80,10 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Table]  |[BSPObject]:FindStaticInBox(&nbsp;[Vector] boxMins, [Vector] boxMaxs&nbsp;)|Returns a list of all Static Props, within the specified box.|
 [Table]  |[BSPObject]:FindStaticInSphere(&nbsp;[Vector] origin, [Number] radius&nbsp;)|Returns a list of all Static Props, within the specified sphere.|
 
-See: [StaticProp] for more functions and details.
+> See: [StaticProp] for more functions and details.
 
 </details>
-
-<details><summary>BSP Skybox Data</summary>
+<details><summary><h3 id="header">BSP Skybox Data</h2></summary>
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
