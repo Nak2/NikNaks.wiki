@@ -151,24 +151,6 @@ VisLeafs are used primarily by the Rendering Engine to determine (before renderi
 ||[VisLeaf]:DebugRender()|Debug-renders the area of the VisLeaf. (⚠️CLIENT ONLY! )
 
 </details>
-<details><summary><h3 id="header">BSP Cubemap Data</h2></summary>
-
-A Cubemap is a texture that represents a three-dimensional rendering of an area. Used for reflections.
-Note that the engine control what Cubemap-texture is being used. See more here: https://developer.valvesoftware.com/wiki/Cubemaps
-
-|Returns | Functions | Description |
-|--------|-----------|-------------|
-|[Table]|[BSPObject]:GetCubemaps()|Returns a list of Cubemap objects within the map.|
-|[CubeMap](https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[BSPObject]:FindNearestCubemap(&nbsp;[Vector] position&nbsp;)|Returns the nearest Cubemap. This can be nil as the engine only changes nearby the object.|
-
-|Returns | Functions | Description |
-|--------|-----------|-------------|
-|[Vector] position|[CubeMap]:GetPos()|Returns the position of the Cubemap.
-|[Number] index|[CubeMap]:GetIndex()|Returns the index of the Cubemap.
-|[String] texture|[CubeMap]:GetTexture()|Returns the texture the Cubemap use.
-|[Number] size|[CubeMap]:GetSize()|Returns the size of the Cubemap.
-
-</details>
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
