@@ -6,6 +6,7 @@ Map-creators can store any type of data onto these entities.
 |Returns | Functions | Description |
 |--------|-----------|-------------|
 |[Table]|[BSPObject]:GetEntity(&nbsp;[Number]&nbsp;index&nbsp;)|Returns the raw entity data said entity.|
+|[Table]|[BSPObject]:GetEntities()|Returns a list of all entity-data for said map.|
 |[Table]|[BSPObject]:FindInSphere(&nbsp;[Vector]&nbsp;origin, [Number]&nbsp;radius&nbsp;)|Returns a list of entity data, within the specified sphere.|
 |[Table]|[BSPObject]:FindInBox(&nbsp;[Vector]&nbsp;boxMins, [Vector]&nbsp;boxMaxs&nbsp;)|Returns a list of entity data, within the specified box.|
 |[Table]|[BSPObject]:FindByName(&nbsp;[String]&nbsp;name&nbsp;)|Returns a list of entity data, matching the name ( targetname ).|
