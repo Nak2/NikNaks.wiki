@@ -103,7 +103,7 @@ Static Props are models baked into the map. These objects can't move, animate or
 <details><summary><h3 id="header">BSP Cubemap Data</h2></summary>
 
 A Cubemap is a texture that represents a three-dimensional rendering of an area. Used for reflections.
-Note that the engine itself change the Cubemap and use the direct texture. See more here: https://developer.valvesoftware.com/wiki/Cubemaps
+Note that the engine control what Cubemap-texture is being used. See more here: https://developer.valvesoftware.com/wiki/Cubemaps
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
