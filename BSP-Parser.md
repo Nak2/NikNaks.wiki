@@ -144,8 +144,8 @@ VisLeafs are used primarily by the Rendering Engine to determine (before renderi
 |[Boolean]|[VisLeaf]:Has2DSkyboxInPVS()|Returns true if the VisLeaf's PVS will render a 2D skybox within it.<br>⚠️:Seems broken since GoldSrc. Use `HasSkyboxInPVS()` instead!
 |[Boolean]|[VisLeaf]:HasWater()|Returns true if the VisLeaf's has water within it.
 |[Table](https://wiki.facepunch.com/gmod/boolean)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf]:GetWaterData()|Returns the waterdata for the Leaf, if it has any.
-|[Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf];GetWaterMaxZ()|Returns the max-height of the water the leaf is in.
-|[Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf];GetWaterMinZ()|Returns the min-height of the water the leaf is in.
+|[Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf]:GetWaterMaxZ()|Returns the max-height of the water the leaf is in.
+|[Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|[VisLeaf]:GetWaterMinZ()|Returns the min-height of the water the leaf is in.
 |[Boolean]|[VisLeaf]:IsOutsideMap()|Returns true if the VisLeaf's is outside the map.
 |[Number]|[VisLeaf]:GetCluster()|Returns the VisLeaf's cluster-number.
 ||[VisLeaf]:DebugRender()|Debug-renders the area of the VisLeaf. (⚠️CLIENT ONLY! )
