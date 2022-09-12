@@ -1,25 +1,46 @@
-Static Props are models baked into the map. These objects can't move, animate or be retrieved by other means.
+Static Props are models baked into the map. These objects can't move, animate or be edited by other means.
 
-> **Note:** These objects created by [Map.ReadBSP](https://github.com/Nak2/NikNaks/wiki/BSP-Parser) are only a reference to the object within the mapfile.
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+[StaticProp](StaticProp)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)  |[BSPObject]:GetStaticProp(&nbsp;[Number] index)&nbsp;|Returns the Static Prop with said index.
+[Table]  |[BSPObject]:GetStaticProps()|Returns a list of all Static Props.|
+[Table]  |[BSPObject]:GetStaticPropModels()|Returns a list of all Static Props models used by the map.|
+[Table]  |[BSPObject]:FindStaticByModel(&nbsp;[String] model&nbsp;)|Returns a list of all Static Props matching the model.|
+[Table]  |[BSPObject]:FindStaticInBox(&nbsp;[Vector] boxMins, [Vector] boxMaxs&nbsp;)|Returns a list of all Static Props, within the specified box.|
+[Table]  |[BSPObject]:FindStaticInSphere(&nbsp;[Vector] origin, [Number] radius&nbsp;)|Returns a list of all Static Props, within the specified sphere.|
 
-|StaticProp Functions                                                               | Returns   | Description |
-|----------------------------------------------------------------------------|-------|-----------------|
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetAngles()                  |[Angle]  |Returns the angle
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetColor()                   |[Color]  |Returns the color.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetDisableX360()             |[Boolean]|Returns true if the static prop is disabled on X360.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetFlags()                   |[Number] |Returns the flags.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetIndex()                   |[Number] |Returns the index.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetLightingOrigin()          |[Vector] |Returns the lighting origion.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetModel()                   |[String] |Returns the model
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetModelBounds()             |[Vector] |Returns the model bounds.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetPos()                     |[Vector] |Returns the position
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetScale()                   |[Number]    |Returns the model scale.
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetSkin()                    |[Number] |Returns the skin
-<nobr>![alt text][sh]<nobr>[StaticProp]:GetSolid()                   |[Number] |Returns the solid enum. See: [SOLID_ENUM](https://wiki.facepunch.com/gmod/Enums/SOLID)
-<nobr>![alt text][sh]<nobr>[StaticProp]:HasFlag( [Number]&nbsp;flag )|[Boolean]|Returns true if the staticprop has a flag.
+> **Note:** A lot of Static Prop variables can only be used in certain BSP versions. Therefore some of these variables will always be the default. See: https://developer.valvesoftware.com/wiki/Source_BSP_File_Format#Static_props for more info.
+
+<br>
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+[Number] |[StaticProp]:GetVersion()|Returns the version of the StaticProp.
+[Number] |[StaticProp]:GetIndex()|Returns the index.|
+[Vector] |[StaticProp]:GetPos()|Returns the position.|
+[Angle] |[StaticProp]:GetAngles()|Returns the angles.|
+[String] |[StaticProp]:GetModel()|Returns the model.|
+[Number] |[StaticProp]:GetSkin()|Returns the model-skin.|
+[Color] |[StaticProp]:GetColor()|Returns the color.|
+[Number] |[StaticProp]:GetScale()|Returns the model-scale.|
+[Number] |[StaticProp]:GetSolid()|Returns the solid enum. See: https://wiki.facepunch.com/gmod/Enums/SOLID|
+[Vector] |[StaticProp]:GetLightingOrigin()|Returns the lighting origion.|
+[Number] |[StaticProp]:GetFlags()|Returns the flags.|
+[Boolean] |[StaticProp]:HasFlag([Number] flag)|Returns true if it has the flag.|
+[Boolean] |[StaticProp]:GetDisableX360()|Returns true if the Static Prop is disabled on X360.|
+[Vector], [Vector] |[StaticProp]:GetModelBounds()|Returns the model bounds.|
+[Number] |[StaticProp]:GetFadeMinDist()|The distance the Static Prop will start fading away.|
+[Number] |[StaticProp]:GetFadeMaxDist()|The distance the Static Prop will stop fading and stop drawing entirely.|
+[Number] |[StaticProp]:GetForceFadeScale()|In some cases while or running in a low DXLevel, the engine will ignore FadeMax/FadeMin variables and forcibly fade the Static Prop. This variable is used to somewhat control the forced-fade-scale.|
+[Number], [Number] |[StaticProp]:GetDXLevel()|Returns the min/max DXLevel to render the Static Prop.|
+[Boolean] |[StaticProp]:HasDXLevel()|Returns true if the client is rendering the Static Prop. ( CLIENT ONLY! )|
+[Number], [Number] |[StaticProp]:GetCPULevel()|Returns the min/max CPULevelto to render the Static Prop.|
+[Number], [Number] |[StaticProp]:GetGPULevel()|Returns the min/max GPULevelto to render the Static Prop.|
+[Number], [Number] |[StaticProp]:GetLightMapResolution()|Returns the lightmapResolutionX and lightmapResolutionY. See: https://tf2maps.net/threads/guide-lightmap-optimization.33113/ for more info|
+[Nunber]|[StaticProp]:GetFlagExs()|Returns the "further" bitflags.
+[Boolean]|[StaticProp]:HasFlagEx([Number] flag)|Returns true if the Static Prop has the the "further" bitflag.
 
 
-> **Note:** Use GetLumpString if you're going to parse a string. It is much faster than GetLump.
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
@@ -34,6 +55,5 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Color]: https://wiki.facepunch.com/gmod/Color
 [nil]: https://wiki.facepunch.com/gmod/nil
 [ByteBuffer]: ByteBuffer
-[BSPObject]: BSP-Parser#bsp-parser
 [StaticProp]: Static-Props
-
+[BSPObject]: BSP-Parser#bsp-parser
