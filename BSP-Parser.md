@@ -31,6 +31,9 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[Vector], [Vector]|[BSPObject]:GetBrushBounds()|Returns the min-/max-positions where brushes are within the map.|
 |[Boolean]|[BSPObject]:IsOutsideMap(&nbsp;[Vector] position&nbsp;)|Returns true if the position is outside of the map.|
 
+[BSP Entity Data](https://github.com/Nak2/NikNaks/wiki/Entity-Data) 
+[BSP Static Props](https://github.com/Nak2/NikNaks/wiki/Static-Props) 
+
 <details><summary>BSP Lump Data</summary>
 
 |Returns | Functions | Description |
