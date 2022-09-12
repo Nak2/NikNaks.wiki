@@ -32,6 +32,10 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[Vector]|[BSPObject]:WorldMax()|Returns the max-positions where brushes are within the map.|
 |[Vector], [Vector]|[BSPObject]:GetBrushBounds()|Returns the min-/max-positions where brushes are within the map.|
 |[Boolean]|[BSPObject]:IsOutsideMap(&nbsp;[Vector] position&nbsp;)|Returns true if the position is outside of the map.|
+|[Boolean]|[BSPObject]:HasTexture(&nbsp;[String]&nbsp;texture&nbsp;)|Returns true if the texture is used by the map.|
+|[Boolean]|[BSPObject]:HasMaterial(&nbsp;[IMaterial]&nbsp;material&nbsp;)|Returns true if the material is used by the map.|
+|[Table]|[BSPObject]:GetTextures()|Returns a table of all texturesused by the map.|
+|[Table]|[BSPObject]:GetMaterials()|Returns a table of all materials used by the map.|
 
 </details>
 
@@ -96,6 +100,24 @@ Static Props are models baked into the map. These objects can't move, animate or
 |[Vector], [Vector]|[BSPObject]:GetSkyboxSize()|Returns the min-/max size of the skybox.|
 
 </details>
+<details><summary><h3 id="header">BSP Cubemap Data</h2></summary>
+
+A Cubemap is a texture that represents a three-dimensional rendering of an area. Used for reflections.
+Note that the engine itself change the Cubemap and use the direct texture. See more here: https://developer.valvesoftware.com/wiki/Cubemaps
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Table]|[BSPObject]:GetCubemaps()|Returns a list of Cubemap objects within the map.|
+|[CubeMap]|[BSPObject]:FindNearestCubemap(&nbsp;[Vector] position&nbsp;)|Returns a list of Cubemap objects within the map.|
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[Vector] position|[CubeMap]:GetPos()|Returns the position of the Cubemap.
+|[Number] index|[CubeMap]:GetIndex()|Returns the index of the Cubemap.
+|[String] texture|[CubeMap]:GetTexture()|Returns the texture the Cubemap use.
+|[Number] size|[CubeMap]:GetSize()|Returns the size of the Cubemap.
+
+</details>
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
@@ -109,6 +131,8 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Vector]: https://wiki.facepunch.com/gmod/Vector
 [Color]: https://wiki.facepunch.com/gmod/Color
 [nil]: https://wiki.facepunch.com/gmod/nil
+[IMaterial]: https://wiki.facepunch.com/gmod/IMaterial
 [BSPObject]: BSP-Parser#bsp-parser
 [StaticProp]: https://github.com/Nak2/NikNaks/wiki/Static-Props
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/BitBuffer
+[Cubemap]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data
