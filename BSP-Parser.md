@@ -12,12 +12,10 @@ local ents = NikNaks.CurrentMap:GetEntities()
 |[BSPObject](BSP-Parser#bsp-parser)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters), BSP_ERROR_CODE |NikNaks.Map(&nbsp;[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) fileName&nbsp;)|Reads the BSP file and returns it as an object. If no fileName given, will read the current map.|
 
 BSP_ERROR_CODE enums:
-```
-NikNaks.BSP_ERROR_FILECANTOPEN
-NikNaks.BSP_ERROR_NOT_BSP
-NikNaks.BSP_ERROR_TOO_NEW
-NikNaks.BSP_ERROR_FILENOTFOUND
-```
+* `NikNaks.BSP_ERROR_FILECANTOPEN`
+* `NikNaks.BSP_ERROR_NOT_BSP`
+* `NikNaks.BSP_ERROR_TOO_NEW`
+* `NikNaks.BSP_ERROR_FILENOTFOUND`
 
 <details open><summary><h3 id="header">BSP Main Functions</h2></summary>
 
