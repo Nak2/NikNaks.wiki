@@ -13,10 +13,10 @@
    - **[VisLeafs and Nodes](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data)**
    - **[Cubemap Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-cubemap-data)**
    - **[PVS and PAS](https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS)**
-- **[PathFinding](PathFinding)**
-  - **[LPathFollower](LPathFollower)**
-  - **[NodeGraph](NodeGraph)**
-  - **NikNav ( NikNaks Navigation )**
-- **Extended functions**
+- **PathFinding (Coming soon)**
+  - **LPathFollower (Coming soon)**
+  - **NodeGraph (Coming soon)**
+  - **NikNav ( NikNaks Navigation ) on ToDo**
+- **Extended functions (Coming soon)**
 
 [Entity Data]: https://github.com/Nak2/NikNaks/wiki/Entity-Data
