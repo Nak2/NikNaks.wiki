@@ -35,3 +35,5 @@ For anything more advanced, you need to use the [BSPObject].
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/BitBuffer
 [Cubemap]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data
 [VisLeaf]:https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data
+[PVS]:https://github.com/Nak2/NikNaks/wiki/PVS---PAS
+[PAS]:https://github.com/Nak2/NikNaks/wiki/PVS---PAS
