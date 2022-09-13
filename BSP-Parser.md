@@ -155,7 +155,7 @@ VisLeafs are used primarily by the Rendering Engine to determine (before renderi
 <details><summary><h3 id="header">BSP PVS and PAS</h2></summary>
 
 PVS (Potentially Visible Set) and PAS (Potentially Audible Set) is a set of collection of [VisLeaf]'s, which might be visible from a given location.
-Thanks to them being per-compiled by hammer, it is a very fast method of checking areas.
+Thanks to them being pre-compiled by hammer, it is a very fast method of checking areas.
 
 PVS is mostly used for render-checks, while NPC's are known to use PAS to react to sounds.
 
