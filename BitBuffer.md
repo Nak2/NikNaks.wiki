@@ -39,10 +39,10 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 #### BitBuffer Floats/Doubles:
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-||[BitBuffer]:WriteFloat(&nbsp;[Number] num&nbsp;)|Writes an IEEE 754 little-endian float|
-|[Number]|[BitBuffer]:ReadFloat()|Reads an IEEE 754 little-endian float|
-||[BitBuffer]:WriteDouble(&nbsp;[Number] num&nbsp;)|Writes an IEEE 754 little-endian double|
-|[Number]|[BitBuffer]:ReadDouble()|Reads an IEEE 754 little-endian double|
+||[BitBuffer]:WriteFloat(&nbsp;[Number] num&nbsp;)|Writes an IEEE 754 float|
+|[Number]|[BitBuffer]:ReadFloat()|Reads an IEEE 754 float|
+||[BitBuffer]:WriteDouble(&nbsp;[Number] num&nbsp;)|Writes an IEEE 754 double|
+|[Number]|[BitBuffer]:ReadDouble()|Reads an IEEE 754 double|
 
 #### BitBuffer Types:
 |Returns | Functions | Description |
