@@ -152,6 +152,29 @@ VisLeafs are used primarily by the Rendering Engine to determine (before renderi
 
 </details>
 
+<details><summary><h3 id="header">BSP PVS and PAS</h2></summary>
+
+PVS (Potentially Visible Set) and PAS (Potentially Audible Set) is a set of collection of [VisLeaf]'s, which might be visible from a given location.
+Thanks to them being per-compiled by hammer, it is a very fast method of checking areas.
+
+PVS is mostly used for render-checks, while NPC's are known to use PAS to react to sounds.
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[PVS]   |[BSPObject]:CreatePVS()| Creates an empty PVS|
+|[PVS]   |[BSPObject]:PVSForOrigin( [Vector] position, [PVS](https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters))|Creates a new or adds a position to a given PVS.
+|[Boolean]   |[BSPObject]:PVSCheck( [Vector] position, [Vector] position2 )| Returns true if the two positions is in same PVS.
+
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[PAS]   |[BSPObject]:CreatePAS()| Creates an empty PAS|
+|[PAS]   |[BSPObject]:PASForOrigin( [Vector] position, [PAS](https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters))|Creates a new or adds a position to a given PAS.
+|[Boolean]   |[BSPObject]:PASCheck( [Vector] position, [Vector] position2 )| Returns true if the two positions is in same PAS.
+
+For more info and functions, see [PVS and PAS](https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS)
+
+</details>
+
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
 [cl]: https://i.imgur.com/Ob2t9EU.png "Client"
@@ -170,3 +193,5 @@ VisLeafs are used primarily by the Rendering Engine to determine (before renderi
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/BitBuffer
 [Cubemap]: https://github.com/Nak2/NikNaks/wiki/BSP-Parser/#bsp-cubemap-data
 [VisLeaf]:https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data
+[PVS]:https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS
+[PAS]:https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS
