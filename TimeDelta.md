@@ -64,7 +64,7 @@ TimeDelta is a simple object to hold the duration of time.
 
 
 [Unix Time]: https://en.wikipedia.org/wiki/Unix_time
-[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime
+[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime-and-Date-Function
 [Number]: https://wiki.facepunch.com/gmod/number
 [String]: https://wiki.facepunch.com/gmod/string
 [Table]: https://wiki.facepunch.com/gmod/table
