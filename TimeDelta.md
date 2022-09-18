@@ -3,7 +3,7 @@
 It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponents); other [Number]'s or [TimeDelta]'s. <br><br>
 [TimeDelta] will also format the time when using [tostring](https://wiki.facepunch.com/gmod/Global.tostring)( [TimeDelta] ). <br>
 ```Lua
-print( NikNaks.TimeDelta( 176520 ) ) -> "2 days, 1 hour and 2 minutes"
+print( "Time: " .. NikNaks.TimeDelta( 176520 ) ) -> "Time: 2 days, 1 hour and 2 minutes"
 ```
 
 <details open><summary><h3 id="header">TimeDelta</h2></summary>
