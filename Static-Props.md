@@ -39,7 +39,7 @@ Static Props are models baked into the map. These objects can't move, animate or
 [Number], [Number] |[StaticProp]:GetCPULevel()|Returns the min/max CPULevelto to render the Static Prop.|
 [Number], [Number] |[StaticProp]:GetGPULevel()|Returns the min/max GPULevelto to render the Static Prop.|
 [Number], [Number] |[StaticProp]:GetLightMapResolution()|Returns the lightmapResolutionX and lightmapResolutionY. See: https://tf2maps.net/threads/guide-lightmap-optimization.33113/ for more info|
-[Nunber]|[StaticProp]:GetFlagExs()|Returns the "further" bitflags.
+[Number]|[StaticProp]:GetFlagExs()|Returns the "further" bitflags.
 [Boolean]|[StaticProp]:HasFlagEx([Number] flag)|Returns true if the Static Prop has the the "further" bitflag.
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
