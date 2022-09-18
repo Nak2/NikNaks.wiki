@@ -8,3 +8,4 @@ local buffer = NikNaks.BitBuffer():WriteFloat(1234):WriteLong(1234):WriteSnort(2
 
 
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/Bitbuffer
+[self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
