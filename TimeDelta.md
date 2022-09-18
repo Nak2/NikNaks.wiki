@@ -14,8 +14,7 @@ TimeDelta is a simple object to hold the duration of time.
 [Number]|[TimeDelta]:GetTotalSeconds()| Returns the total seconds.
 [Bool]|[TimeDelta]:IsPositive()| Returns true if the duration of time is positive.
 [Bool]|[TimeDelta]:IsNegative()| Returns true if the duration of time is negative.
-[Number]|[TimeDelta]:GetTotalSeconds()| Returns the total seconds.
-[Bool]|[TimeDelta]:Totable()| Formats the time into a table with key-values matching the highest value.
+[Table]|[TimeDelta]:Totable()| Formats the time into a table with key-values matching the highest value.
 [self]|[TimeDelta]:AddMiliseconds( [Number] miliseconds)| Adds the given miliseconds.
 [self]|[TimeDelta]:AddSeconds( [Number] seconds)| Adds the given seconds.
 [self]|[TimeDelta]:AddMinutes( [Number] minutes)| Adds the given minutes.
