@@ -16,9 +16,9 @@ For anything more advanced, you need to use the [BSPObject] functions below.
 |Returns | Functions | Description |
 |--------|-----------|-------------|
 |[PVS]   | NikNaks.PVS()|Returns the PVS from the EyePos ( CLIENT ONLY! )|
-[Boolean]| NikNaks.PVS.IsPositionVisible( [Vector] position, [Vector] position2)|Returns true if the two positions are in same PVS.
+[Boolean]| NikNaks.PVS.IsPositionVisible( [Vector] position, [Vector] position2 )|Returns true if the two positions are in same PVS.
 |[PAS]   | NikNaks.PAS()|Returns the PAS from the EyePos ( CLIENT ONLY! )|
-[Boolean]| NikNaks.PAS.IsPositionVisible( [Vector] position, [Vector] position2)|Returns true if the two positions are in same PAS.
+[Boolean]| NikNaks.PAS.IsPositionVisible( [Vector] position, [Vector] position2 )|Returns true if the two positions are in same PAS.
 
 ----
 
