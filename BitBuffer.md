@@ -104,3 +104,4 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 [?]: https://github.com/Nak2/NikNaks/wiki/Getting-started
 [any]: https://wiki.facepunch.com/gmod/any
 [net library]: https://wiki.facepunch.com/gmod/net
+[self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
