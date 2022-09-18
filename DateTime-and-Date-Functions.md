@@ -3,7 +3,7 @@ Some simple date functions:
 |Returns | Functions | Description |
 |--------|-----------|-------------|
 |[Number]|NikNaks.DateTime.DaysInMonth( [Number] month, [Number] year )| Returns the days in the given month.
-|[Bool]|NikNaks.DateTime.IsLeapYear( [Number] year )| Returns true if the year is a leap-year.
+|[Bool]|NikNaks.DateTime.IsLeapYear( [Number] year )| Returns true if the given year is a leap-year.
 |[Table]|NikNaks.DateTime.Calender( [Number] year )|Returns a table-structure with ["year"] and ["month"] as variables.
 
 <br>
