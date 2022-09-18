@@ -1,6 +1,13 @@
 [TimeDelta] is a simple object to hold the duration of time.
 
-It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponents); other [Number]'s or [TimeDelta]'s. <br><br>
+It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponents); other [Number]'s or [TimeDelta]'s. <br>
+[TimeDelta] objects can also be compared with each other.
+```Lua
+if( [TimeDelta] > [TimeDelta] ) then print("The first TimeDelta is larger") end
+if( [TimeDelta] == [TimeDelta] ) then print("The two TimeDelta are the same") end
+if( [TimeDelta] < [TimeDelta] ) then print("The first TimeDelta is smaller") end
+```
+
 [TimeDelta] will also format the time when using [tostring](https://wiki.facepunch.com/gmod/Global.tostring)( [TimeDelta] ). <br>
 ```Lua
 print( "Time: " .. NikNaks.TimeDelta( 176520 ) ) -> "Time: 2 days, 1 hour and 2 minutes"
