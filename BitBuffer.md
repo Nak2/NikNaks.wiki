@@ -14,10 +14,10 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 |[Number]|[BitBuffer]:Tell()|Returns the size of the [BitBuffer]|
 |[self]|[BitBuffer]:Seek(&nbsp;[Number] num&nbsp;)|Sets the pointer to the given position in bits.|
 |[self]|[BitBuffer]:Skip(&nbsp;[Number] int&nbsp;)|Skips the pointer the given bits forward.|
-|[Boolean]|[BitBuffer]:Clear()|Removes all data from the buffer.|
-|[Boolean]|[BitBuffer]:EndOfData()|Returns true if we've reached the end of the buffer.|
-|[Boolean]|[BitBuffer]:IsLittleEndian()|Returns true if the buffer is [little endian](https://en.wikipedia.org/wiki/Endianness).|
-|[Boolean]|[BitBuffer]:IsBigEndian()|Returns true if the buffer is [big endian](https://en.wikipedia.org/wiki/Endianness).|
+|[Bool]|[BitBuffer]:Clear()|Removes all data from the buffer.|
+|[Bool]|[BitBuffer]:EndOfData()|Returns true if we've reached the end of the buffer.|
+|[Bool]|[BitBuffer]:IsLittleEndian()|Returns true if the buffer is [little endian](https://en.wikipedia.org/wiki/Endianness).|
+|[Bool]|[BitBuffer]:IsBigEndian()|Returns true if the buffer is [big endian](https://en.wikipedia.org/wiki/Endianness).|
 |[self]|[BitBuffer]:SetLittleEndian()|Sets the buffer to [big endian](https://en.wikipedia.org/wiki/Endianness).|
 |[self]|[BitBuffer]:SetBigEndian()|Sets the buffer to [big endian](https://en.wikipedia.org/wiki/Endianness).|
 ||[BitBuffer]:Debug()|Prints the data to the console.|
