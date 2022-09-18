@@ -64,6 +64,14 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 ||[BitBuffer]:WriteStringNull(&nbsp;[String] str&nbsp;)|Writes a string using a nullbyte at the end. Note: Will remove all nullbytes given.|
 |[String]|[BitBuffer]:ReadStringNull(&nbsp;[Number](Number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) maxLength&nbsp;)|Reads a string using a nullbyte at the end. Note: ReadStringNull is a bit slower than ReadString.|
 
+#### BitBuffer Net functions:
+|Returns | Functions | Description |
+|--------|-----------|-------------|
+|[BitBuffer]|NikNaks.BitBuffer.FromNet(&nbsp;[Number] bits&nbsp;)|Reads the bits from [net library] and returns it as a [BitBuffer].|
+|[Number]|NikNaks.BitBuffer.ToNet(&nbsp;[BitBuffer] buffer&nbsp;)|Writes the [BitBuffer] to the [net library] and returns the amount of bits it wrote.|
+|[self]|[BitBuffer]:ReadFromNet(&nbsp;[Number] bits&nbsp;)|Reads the bits from [net library] and returns it as a [BitBuffer].|
+|[Number]|[BitBuffer]:WriteToNet()|Writes the [BitBuffer] to the [net library] and returns the amount of bits it wrote.|
+
 [sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
 [cl]: https://i.imgur.com/Ob2t9EU.png "Client"
@@ -81,3 +89,4 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 [BitBuffer]: https://github.com/Nak2/NikNaks/wiki/Bitbuffer
 [?]: https://github.com/Nak2/NikNaks/wiki/Getting-started
 [any]: https://wiki.facepunch.com/gmod/any
+[net library]: https://wiki.facepunch.com/gmod/net
