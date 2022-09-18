@@ -65,7 +65,7 @@ Variable Names
 
 
 [Unix Time]: https://en.wikipedia.org/wiki/Unix_time
-[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime
+[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime-and-Date-Function
 [Number]: https://wiki.facepunch.com/gmod/number
 [String]: https://wiki.facepunch.com/gmod/string
 [Table]: https://wiki.facepunch.com/gmod/table
@@ -81,3 +81,4 @@ Variable Names
 [any]: https://wiki.facepunch.com/gmod/any
 [net library]: https://wiki.facepunch.com/gmod/net
 [self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
+[TimeDelta]: https://github.com/Nak2/NikNaks/wiki/TimeDelta
