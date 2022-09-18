@@ -1,4 +1,10 @@
-TimeDelta is a simple object to hold the duration of time.
+[TimeDelta] is a simple object to hold the duration of time.
+
+It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponentiation) other [Number]'s or [TimeDelta]'s <br>
+[TimeDelta] will also format the time when using tostring( [TimeDelta] ). <br>
+```Lua
+print( NikNaks.TimeDelta( 176520 ) ) -> "2 days, 1 hour and 2 minutes"
+```
 
 <details open><summary><h3 id="header">TimeDelta</h2></summary>
 
@@ -25,10 +31,9 @@ TimeDelta is a simple object to hold the duration of time.
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-[Number]|[TimeDelta]:GetTotalSeconds()| Returns the total seconds.
+[Table]|[TimeDelta]:Totable()| Formats the time into a table with key-values matching the highest value.
 [Bool]|[TimeDelta]:IsPositive()| Returns true if the duration of time is positive.
 [Bool]|[TimeDelta]:IsNegative()| Returns true if the duration of time is negative.
-[Table]|[TimeDelta]:Totable()| Formats the time into a table with key-values matching the highest value.
 [self]|[TimeDelta]:AddMiliseconds( [Number] miliseconds)| Adds the given miliseconds.
 [self]|[TimeDelta]:AddSeconds( [Number] seconds)| Adds the given seconds.
 [self]|[TimeDelta]:AddMinutes( [Number] minutes)| Adds the given minutes.
@@ -58,6 +63,7 @@ TimeDelta is a simple object to hold the duration of time.
 [Number]|[TimeDelta]:GetCenturies( [Number] centuries)| Returns the time as centuries.
 
 </details>
+
 
 [Unix Time]: https://en.wikipedia.org/wiki/Unix_time
 [DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime-and-Date-Function
