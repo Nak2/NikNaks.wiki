@@ -31,7 +31,10 @@ print( "Time: " .. NikNaks.TimeDelta( 176520 ) ) -> "Time: 2 days, 1 hour and 2 
 - `NikNaks.TimeDelta.Year` = 31535965
 - `NikNaks.TimeDelta.Decade` = 315359654
 - `NikNaks.TimeDelta.Century` = 3153596543
-> **Note:** Year, Decade and Century variables are rounded and will not count leap-years. You would have to parse in the two dates using [DateTime] and compare to get the correct variables.
+> **Note:** Year, Decade and Century variables are rounded and will not count leap-years. You would have to parse in the two dates using [DateTime] and compare to get the correct variables;
+> ```Lua
+> print("Time until 2033: " .. NikNaks.DateTime( ):TimeUntil( NikNaks.DateTime("2033") )) -> "Time until 2033: 10 years, 107 days, 9 hours and 53 seconds"
+> ```
 
 </details>
 <details open><summary><h3 id="header">TimeDelta Functions</h2></summary>
