@@ -80,3 +80,4 @@ TimeDelta is a simple object to hold the duration of time.
 [any]: https://wiki.facepunch.com/gmod/any
 [net library]: https://wiki.facepunch.com/gmod/net
 [self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
+[TimeDelta]: https://github.com/Nak2/NikNaks/wiki/TimeDelta
