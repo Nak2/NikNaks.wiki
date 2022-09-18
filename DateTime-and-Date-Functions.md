@@ -1,4 +1,4 @@
-DateTime is an object that allows you to manipulate date and time with simple functions.
+Some simple date functions:
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
@@ -7,6 +7,10 @@ DateTime is an object that allows you to manipulate date and time with simple fu
 |[Table]|NikNaks.DateTime.Calender( [Number] year )|Returns a table-structure with ["year"] and ["month"] as variables.
 
 <br>
+
+<details open><summary><h3 id="header">DateTime</h2></summary>
+
+[DateTime] is a simple object structure that allows you to manipulate date and time with a few simple functions.<br>
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
@@ -23,19 +27,20 @@ Examples on supported DataTime String-Formats:
 "Thu, 01 Sep 2022 00:12:00"
 ```
 
-<br>
+</details>
+<details open><summary><h3 id="header">DateTime Functions</h2></summary>
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[Number]|[DateTime]:TimeUntil( [Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[DateTime]()[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) var )| Returns the seconds ([Unix Time]) until the given date.
+|[TimeDelta]|[DateTime]:TimeUntil( [Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[DateTime]()[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) var )| Returns the [TimeDelta] object until the given date. If no variable is given, it will use the current time.
 |[String]/[Table]|[DateTime]:ToDate( [String] format )| Returns the date/time as a formatted string or in a table. <br>See: https://wiki.facepunch.com/gmod/os.date
 |[Number]|[DateTime]:GetUnix()| Returns [Unix Time] as a [Number].
 
-DateTime objects can also be added or subtracted with unix-numbers.
+DateTime objects can also be added or subtracted with unix-numbers or another DateTime.
 ```Lua
-[DateTime] = [DateTime] - 86400 // Returns a new DateTime object that are 24 hours behind
-[DateTime] = [DateTime] + NikNaks.TimeDelta.Hour // Returns a new DateTime object that is 1hour ahead
-[DateTime] = [DateTime] + [DateTime] // Returns a new DateTime object that is the delta between the two DateTimes ahead.
+[DateTime] = [DateTime] - 86400 // Returns a new DateTime object that are 24 hours behind.
+[DateTime] = [DateTime] + NikNaks.TimeDelta.Hour // Returns a new DateTime object that is 1hour ahead.
+[TimeDelta] = [DateTime] - [DateTime] // Returns a [TimeDelta] object between the two DateTimes.
 ```
 
 DateTime objects can also be compared with each other.
@@ -45,6 +50,8 @@ if( [DateTime] == [DateTime] ) then print("The two DateTime is the same") end
 if( [DateTime] < [DateTime] ) then print("The first DateTime is older") end
 ```
 
+</details>
+<details><summary><h3 id="header">DateTime Variables</h2></summary>
 
 Variable Names
 - `NikNaks.DateTime.day` A variable with the current day.
@@ -54,10 +61,11 @@ Variable Names
 - `NikNaks.DateTime.now` / `NikNaks.DateTime.today` A variable returning the current [DateTime].
 - `NikNaks.DateTime.tomorrow` A variable returning the [DateTime] 24 hours ahead.
 
+</details>
+
+
 [Unix Time]: https://en.wikipedia.org/wiki/Unix_time
-[sv]: https://i.imgur.com/ms7VOvb.png "Server"
-[sh]: https://i.imgur.com/OEu9WCI.png "Shared"
-[cl]: https://i.imgur.com/Ob2t9EU.png "Client"
+[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime
 [Number]: https://wiki.facepunch.com/gmod/number
 [String]: https://wiki.facepunch.com/gmod/string
 [Table]: https://wiki.facepunch.com/gmod/table
@@ -73,4 +81,3 @@ Variable Names
 [any]: https://wiki.facepunch.com/gmod/any
 [net library]: https://wiki.facepunch.com/gmod/net
 [self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
-[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime
