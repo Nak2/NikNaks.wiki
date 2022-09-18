@@ -10,7 +10,7 @@ DateTime is an object that allows you to manipulate date and time with simple fu
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[DateTime][?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|NikNaks.DateTime.Get( [Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[DateTime]()[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) var )|Returns a [DateTime] object matching the given [Unix Time], matching the given [String] using the ISO-standard or copy the [DateTime] given.
+|[DateTime](https://github.com/Nak2/NikNaks/wiki/DateTime)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|NikNaks.DateTime.Get( [Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[DateTime]()[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) var )|Returns a [DateTime] object matching the given [Unix Time], matching the given [String] using the ISO-standard or copy the [DateTime] given.
 
 Examples on supported DataTime String-Formats:
 ```Lua
@@ -73,4 +73,4 @@ Variable Names
 [any]: https://wiki.facepunch.com/gmod/any
 [net library]: https://wiki.facepunch.com/gmod/net
 [self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
-[DateTime]: 
+[DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime
