@@ -85,3 +85,4 @@ For anything more advanced, you need to use the [BSPObject] functions below.
 [VisLeaf]:https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data
 [PVS]:https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS
 [PAS]:https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS
+[self]: https://github.com/Nak2/NikNaks/wiki/Returning-self
