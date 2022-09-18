@@ -7,6 +7,20 @@ TimeDelta is a simple object to hold the duration of time.
 [TimeDelta]|NikNaks.TimeDelta( [Number] seconds )| Returns a timedelta object.
 
 </details>
+<details><summary><h3 id="header">TimeDelta Variables</h2></summary>
+
+- `NikNaks.TimeDelta.Milisecond` = 0.001
+- `NikNaks.TimeDelta.Second` = 1
+- `NikNaks.TimeDelta.Minute` = 60
+- `NikNaks.TimeDelta.Hour` = 3600
+- `NikNaks.TimeDelta.Day` = 86400
+- `NikNaks.TimeDelta.Week` = 604800
+- `NikNaks.TimeDelta.Year` = 31535965
+- `NikNaks.TimeDelta.Decade` = 315359654
+- `NikNaks.TimeDelta.Century` = 3153596543
+> **Note:** Year, Decade and Century variables are rounded and will not count leap-years. You would have to parse in the two dates using [DateTime] and compare to get the correct variables.
+
+</details>
 <details open><summary><h3 id="header">TimeDelta Functions</h2></summary>
 
 |Returns | Functions | Description |
@@ -44,23 +58,6 @@ TimeDelta is a simple object to hold the duration of time.
 [Number]|[TimeDelta]:GetCenturies( [Number] centuries)| Returns the time as centuries.
 
 </details>
-<details><summary><h3 id="header">TimeDelta Variables</h2></summary>
-
-- `NikNaks.TimeDelta.Milisecond` = 0.001
-- `NikNaks.TimeDelta.Second` = 1
-- `NikNaks.TimeDelta.Minute` = 60
-- `NikNaks.TimeDelta.Hour` = 3600
-- `NikNaks.TimeDelta.Day` = 86400
-- `NikNaks.TimeDelta.Week` = 604800
-- `NikNaks.TimeDelta.Year` = 31535965
-- `NikNaks.TimeDelta.Decade` = 315359654
-- `NikNaks.TimeDelta.Century` = 3153596543
-> **Note:** Year, Decade and Century variables are rounded and will not count leap-years. You would have to parse in the two dates using [DateTime] and compare to get the correct variables.
-
-</details>
-
-
-
 
 [Unix Time]: https://en.wikipedia.org/wiki/Unix_time
 [DateTime]: https://github.com/Nak2/NikNaks/wiki/DateTime-and-Date-Function
