@@ -13,6 +13,8 @@
    - **[VisLeafs and Nodes](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-visleafs--node-data)**
    - **[Cubemap Data](https://github.com/Nak2/NikNaks/wiki/BSP-Parser#bsp-cubemap-data)**
    - **[PVS and PAS](https://github.com/Nak2/NikNaks/wiki/PVS-and-PAS)**
+- **[DateTime and Date-Functions](https://github.com/Nak2/NikNaks/wiki/DateTime-and-Date-Functions)
+- **[TimeDelta](https://github.com/Nak2/NikNaks/wiki/TimeDelta)
 - **PathFinding (Coming soon)**
   - **LPathFollower (Coming soon)**
   - **NodeGraph (Coming soon)**
