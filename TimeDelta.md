@@ -1,6 +1,6 @@
 [TimeDelta] is a simple object to hold the duration of time.
 
-It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponentiation) other [Number]'s or [TimeDelta]'s <br>
+It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponents) other [Number]'s or [TimeDelta]'s <br>
 [TimeDelta] will also format the time when using tostring( [TimeDelta] ). <br>
 ```Lua
 print( NikNaks.TimeDelta( 176520 ) ) -> "2 days, 1 hour and 2 minutes"
@@ -34,33 +34,33 @@ print( NikNaks.TimeDelta( 176520 ) ) -> "2 days, 1 hour and 2 minutes"
 [Table]|[TimeDelta]:Totable()| Formats the time into a table with key-values matching the highest value.
 [Bool]|[TimeDelta]:IsPositive()| Returns true if the duration of time is positive.
 [Bool]|[TimeDelta]:IsNegative()| Returns true if the duration of time is negative.
-[self]|[TimeDelta]:AddMiliseconds( [Number] miliseconds)| Adds the given miliseconds.
-[self]|[TimeDelta]:AddSeconds( [Number] seconds)| Adds the given seconds.
-[self]|[TimeDelta]:AddMinutes( [Number] minutes)| Adds the given minutes.
-[self]|[TimeDelta]:AddHours( [Number] hours)| Adds the given hours.
-[self]|[TimeDelta]:AddDays( [Number] days)| Adds the given days.
-[self]|[TimeDelta]:AddWeeks( [Number] weeks)| Adds the given weeks.
-[self]|[TimeDelta]:AddYears( [Number] years)| Adds the given years.
-[self]|[TimeDelta]:AddDecades( [Number] decades)| Adds the given decades.
-[self]|[TimeDelta]:AddCenturies( [Number] centuries)| Adds the given centuries.
-[self]|[TimeDelta]:RemoveMiliseconds( [Number] miliseconds)| Removes the given miliseconds.
-[self]|[TimeDelta]:RemoveSeconds( [Number] seconds)| Removes the given seconds.
-[self]|[TimeDelta]:RemoveMinutes( [Number] minutes)| Removes the given minutes.
-[self]|[TimeDelta]:RemoveHours( [Number] hours)| Removes the given hours.
-[self]|[TimeDelta]:RemoveDays( [Number] days)| Removes the given days.
-[self]|[TimeDelta]:RemoveWeeks( [Number] weeks)| Removes the given weeks.
-[self]|[TimeDelta]:RemoveYears( [Number] years)| Removes the given years.
-[self]|[TimeDelta]:RemoveDecades( [Number] decades)| Removes the given decades.
-[self]|[TimeDelta]:RemoveCenturies( [Number] centuries)| Removes the given centuries.
-[Number]|[TimeDelta]:GetMiliseconds( [Number] miliseconds)| Returns the time as miliseconds.
-[Number]|[TimeDelta]:GetSeconds( [Number] seconds)| Returns the time as seconds.
-[Number]|[TimeDelta]:GetMinutes( [Number] minutes)| Returns the time as minutes.
-[Number]|[TimeDelta]:GetHours( [Number] hours)| Returns the time as hours.
-[Number]|[TimeDelta]:GetDays( [Number] days)| Returns the time as days.
-[Number]|[TimeDelta]:GetWeeks( [Number] weeks)| Returns the time as weeks.
-[Number]|[TimeDelta]:GetYears( [Number] years)| Returns the time as years.
-[Number]|[TimeDelta]:GetDecades( [Number] decades)| Returns the time as decades.
-[Number]|[TimeDelta]:GetCenturies( [Number] centuries)| Returns the time as centuries.
+[self]|[TimeDelta]:AddMiliseconds( [Number]&nbsp;miliseconds)| Adds the given miliseconds.
+[self]|[TimeDelta]:AddSeconds( [Number]&nbsp;seconds)| Adds the given seconds.
+[self]|[TimeDelta]:AddMinutes( [Number]&nbsp;minutes)| Adds the given minutes.
+[self]|[TimeDelta]:AddHours( [Number]&nbsp;hours)| Adds the given hours.
+[self]|[TimeDelta]:AddDays( [Number]&nbsp;days)| Adds the given days.
+[self]|[TimeDelta]:AddWeeks( [Number]&nbsp;weeks)| Adds the given weeks.
+[self]|[TimeDelta]:AddYears( [Number]&nbsp;years)| Adds the given years.
+[self]|[TimeDelta]:AddDecades( [Number]&nbsp;decades)| Adds the given decades.
+[self]|[TimeDelta]:AddCenturies( [Number]&nbsp;centuries)| Adds the given centuries.
+[self]|[TimeDelta]:RemoveMiliseconds( [Number]&nbsp;miliseconds)| Removes the given miliseconds.
+[self]|[TimeDelta]:RemoveSeconds( [Number]&nbsp;seconds)| Removes the given seconds.
+[self]|[TimeDelta]:RemoveMinutes( [Number]&nbsp;minutes)| Removes the given minutes.
+[self]|[TimeDelta]:RemoveHours( [Number]&nbsp;hours)| Removes the given hours.
+[self]|[TimeDelta]:RemoveDays( [Number]&nbsp;days)| Removes the given days.
+[self]|[TimeDelta]:RemoveWeeks( [Number]&nbsp;weeks)| Removes the given weeks.
+[self]|[TimeDelta]:RemoveYears( [Number]&nbsp;years)| Removes the given years.
+[self]|[TimeDelta]:RemoveDecades( [Number]&nbsp;decades)| Removes the given decades.
+[self]|[TimeDelta]:RemoveCenturies( [Number]&nbsp;centuries)| Removes the given centuries.
+[Number]|[TimeDelta]:GetMiliseconds( [Number]&nbsp;miliseconds)| Returns the time as miliseconds.
+[Number]|[TimeDelta]:GetSeconds( [Number]&nbsp;seconds)| Returns the time as seconds.
+[Number]|[TimeDelta]:GetMinutes( [Number]&nbsp;minutes)| Returns the time as minutes.
+[Number]|[TimeDelta]:GetHours( [Number]&nbsp;hours)| Returns the time as hours.
+[Number]|[TimeDelta]:GetDays( [Number]&nbsp;days)| Returns the time as days.
+[Number]|[TimeDelta]:GetWeeks( [Number]&nbsp;weeks)| Returns the time as weeks.
+[Number]|[TimeDelta]:GetYears( [Number]&nbsp;years)| Returns the time as years.
+[Number]|[TimeDelta]:GetDecades( [Number]&nbsp;decades)| Returns the time as decades.
+[Number]|[TimeDelta]:GetCenturies( [Number]&nbsp;centuries)| Returns the time as centuries.
 
 </details>
 
