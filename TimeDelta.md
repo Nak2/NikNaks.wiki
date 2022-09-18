@@ -1,7 +1,7 @@
 [TimeDelta] is a simple object to hold the duration of time.
 
 It supports +(addition), -(subtraction), * (multiplication), / (division), and ^(exponents); other [Number]'s or [TimeDelta]'s. <br><br>
-[TimeDelta] will also format the time when using tostring( [TimeDelta] ). <br>
+[TimeDelta] will also format the time when using [tostring](https://wiki.facepunch.com/gmod/Global.tostring)( [TimeDelta] ). <br>
 ```Lua
 print( NikNaks.TimeDelta( 176520 ) ) -> "2 days, 1 hour and 2 minutes"
 ```
