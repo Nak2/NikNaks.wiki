@@ -14,7 +14,7 @@ Some simple date functions:
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[DateTime](https://github.com/Nak2/NikNaks/wiki/DateTime)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|NikNaks.DateTime.Get( [Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)/[DateTime]()[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) var )|Returns a [DateTime] object matching the given [Unix Time], matching the given [String] using the ISO-standard or copy the [DateTime] given.
+|[DateTime](https://github.com/Nak2/NikNaks/wiki/DateTime)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters)|NikNaks.DateTime.Get( [Number](https://wiki.facepunch.com/gmod/number)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) / [String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) / [TimeDelta](https://github.com/Nak2/NikNaks/wiki/TimeDelta)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) / [DateTime](https://github.com/Nak2/NikNaks/wiki/DateTime-and-Date-Functions)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) var )|Returns a [DateTime] object matching the given [Unix Time], matching the given [String] using the ISO-standard, [TimeDelta] from the current time or copy the [DateTime] given.
 
 Examples on supported DataTime String-Formats:
 ```Lua
