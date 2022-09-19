@@ -18,7 +18,7 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 |[Bool]|[BitBuffer]:EndOfData()|Returns true if we've reached the end of the buffer.|
 |[Bool]|[BitBuffer]:IsLittleEndian()|Returns true if the buffer is [little endian](https://en.wikipedia.org/wiki/Endianness).|
 |[Bool]|[BitBuffer]:IsBigEndian()|Returns true if the buffer is [big endian](https://en.wikipedia.org/wiki/Endianness).|
-|[self]|[BitBuffer]:SetLittleEndian()|Sets the buffer to [big endian](https://en.wikipedia.org/wiki/Endianness).|
+|[self]|[BitBuffer]:SetLittleEndian()|Sets the buffer to [little endian](https://en.wikipedia.org/wiki/Endianness).|
 |[self]|[BitBuffer]:SetBigEndian()|Sets the buffer to [big endian](https://en.wikipedia.org/wiki/Endianness).|
 ||[BitBuffer]:Debug()|Prints the data to the console.|
 
