@@ -33,22 +33,22 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 #### Bitbuffer Integers:
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[self]|[BitBuffer]:WriteLong(&nbsp;[Number] num&nbsp;)|Writes a 4 byte number ( -2147483648, 2147483647 )|
-|[Number]|[BitBuffer]:ReadLong()|Reads a 4 byte number ( -2147483648, 2147483647 )|
-|[self]|[BitBuffer]:WriteShort(&nbsp;[Number] num&nbsp;)|Writes a 2 byte number ( -32768, 32767 )|
-|[Number]|[BitBuffer]:ReadShort()|Reads an 2 byte number ( -32768, 32767 )|
-|[self]|[BitBuffer]:WriteSignedByte(&nbsp;[Number] byte&nbsp;)|Writes a signed byte ( -128, 127 )|
-|[Number]|[BitBuffer]:ReadSignedByte()|Writes a signed byte ( -128, 127 )|
-|[self]|[BitBuffer]:WriteULong(&nbsp;[Number] num&nbsp;)|Writes an unsigned 4 byte number ( 0, 4294967295 )|
-|[Number]|[BitBuffer]:ReadULong()|Reads an unsigned 4 byte number ( 0, 4294967295 )|
-|[self]|[BitBuffer]:WriteUShort(&nbsp;[Number] num&nbsp;)|Writes an unsigned 2 byte number ( 0, 65535 )|
-|[Number]|[BitBuffer]:ReadUShort()|Reads an unsigned 2 byte number ( 0, 65535 )|
-|[self]|[BitBuffer]:WriteByte(&nbsp;[Number] byte&nbsp;)|Writes a byte ( 0, 255 )|
-|[Number]|[BitBuffer]:ReadByte()|Reads a byte ( 0, 255 )|
-|[self]|[BitBuffer]:WriteNibble(&nbsp;[Number] num&nbsp;)|Writes a 4 bit unsigned number ( 0, 15 )|
-|[Number]|[BitBuffer]:ReadNibble()|Reads a 4 bit unsigned number ( 0, 15 )|
-|[self]|[BitBuffer]:WriteSnort(&nbsp;[Number] num&nbsp;)|Writes a 2 bit unsigned number ( 0, 3 )|
-|[Number]|[BitBuffer]:ReadSnort()|Reads a 2 bit unsigned number ( 0, 3 )|
+|[self]|[BitBuffer]:WriteLong(&nbsp;[Number] num&nbsp;)|Writes a 4 byte number ( -2147483648 to 2147483647 )|
+|[Number]|[BitBuffer]:ReadLong()|Reads a 4 byte number ( -2147483648 to 2147483647 )|
+|[self]|[BitBuffer]:WriteShort(&nbsp;[Number] num&nbsp;)|Writes a 2 byte number ( -32768 to 32767 )|
+|[Number]|[BitBuffer]:ReadShort()|Reads an 2 byte number ( -32768 to 32767 )|
+|[self]|[BitBuffer]:WriteSignedByte(&nbsp;[Number] byte&nbsp;)|Writes a signed byte ( -128 to 127 )|
+|[Number]|[BitBuffer]:ReadSignedByte()|Reads a signed byte ( -128 to 127 )|
+|[self]|[BitBuffer]:WriteULong(&nbsp;[Number] num&nbsp;)|Writes an unsigned 4 byte number ( 0 to 4294967295 )|
+|[Number]|[BitBuffer]:ReadULong()|Reads an unsigned 4 byte number ( 0 to 4294967295 )|
+|[self]|[BitBuffer]:WriteUShort(&nbsp;[Number] num&nbsp;)|Writes an unsigned 2 byte number ( 0 to 65535 )|
+|[Number]|[BitBuffer]:ReadUShort()|Reads an unsigned 2 byte number ( 0 to 65535 )|
+|[self]|[BitBuffer]:WriteByte(&nbsp;[Number] byte&nbsp;)|Writes a byte ( 0 to 255 )|
+|[Number]|[BitBuffer]:ReadByte()|Reads a byte ( 0 to 255 )|
+|[self]|[BitBuffer]:WriteNibble(&nbsp;[Number] num&nbsp;)|Writes a 4 bit unsigned number ( 0 to 15 )|
+|[Number]|[BitBuffer]:ReadNibble()|Reads a 4 bit unsigned number ( 0 to 15 )|
+|[self]|[BitBuffer]:WriteSnort(&nbsp;[Number] num&nbsp;)|Writes a 2 bit unsigned number ( 0 to 3 )|
+|[Number]|[BitBuffer]:ReadSnort()|Reads a 2 bit unsigned number ( 0 to 3 )|
 
 #### BitBuffer Floats/Doubles:
 |Returns | Functions | Description |
