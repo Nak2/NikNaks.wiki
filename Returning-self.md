@@ -1,4 +1,4 @@
-Functions returning [self] is a method known as [method chaining](https://en.wikipedia.org/wiki/Method_chaining). A common syntax allow you to chain functions together in a single statement without requiring variables to store the output.
+Functions returning [self] is a method known as [method chaining](https://en.wikipedia.org/wiki/Method_chaining). A common syntax that allow you to chain functions together in a single statement, without requiring any variables to store the output.
 
 An example is how you can chain the [BitBuffer]'s write functions:
 ```Lua
