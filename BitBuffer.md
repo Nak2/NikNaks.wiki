@@ -3,7 +3,7 @@ They offer up to 80x the speed of regular file I/O operations, supports non-byte
 
 |Returns | Functions | Description |
 |--------|-----------|-------------|
-|[BitBuffer]|NikNaks.BitBuffer(&nbsp;[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) /[Table](https://wiki.facepunch.com/gmod/table)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) data, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) little_endian&nbsp;=&nbsp;true)|Creates a new BitBuffer. <br>Can be given a Data-[String] or a [Table] with 32bit numbers. |
+|[BitBuffer]|NikNaks.BitBuffer(&nbsp;[String](https://wiki.facepunch.com/gmod/string)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) /[Table](https://wiki.facepunch.com/gmod/table)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) data, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) little_endian&nbsp;=&nbsp;true)|Creates a new BitBuffer. <br>Can be given a Data-[String] or -[Table] with 32bit numbers. |
 |[BitBuffer]|NikNaks.BitBuffer.OpenFile(&nbsp;[String] fileName, [String](String)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) gamePath, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) lzma, [Bool](Bool)[?](https://github.com/Nak2/NikNaks/wiki/Optional-Parameters) little_endian&nbsp;)|Same as file.Open, but returns it as a bitbuffer. little_endian is true by default.|
 |[Number]|NikNaks.BitBuffer.StringToInt(&nbsp;[String] str&nbsp;)|Takes a string of 1-4 charectors and converts it into a Little-Endian int|
 |[String]|NikNaks.BitBuffer.IntToString(&nbsp;[Number] int&nbsp;)|Takes an Little-Endian number and converts it into a 4 char-string|
